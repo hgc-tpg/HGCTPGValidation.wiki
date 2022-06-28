@@ -1,4 +1,4 @@
-## General information
+## [General Information](https://github.com/hgc-tpg/HGCTPGValidation/wiki/General-Information)
 
 ## [Jenkins job configuration](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Jenkins-job-configuration)
 

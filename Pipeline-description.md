@@ -9,7 +9,7 @@ InstallAutoValidationPackage: get the code from https://github.com/hgc-tpg/HGCTP
 
 ## BuildCMSSWTest
 
-During this stage we run the code from the PR. As this code is containing the new developments or fixes, we start with testing it, so if there are some problems, the job stops. 
+During this stage we run the code from the PR. If there are any problems, the job stops. 
 
 The stage has 3 parts:
 

@@ -1,4 +1,5 @@
 The pipeline is organised in 4 mains stages each of them divided in sub-stages:
+https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
 
 ## Initialize
 

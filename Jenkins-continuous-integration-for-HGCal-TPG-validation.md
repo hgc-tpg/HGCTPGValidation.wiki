@@ -2,6 +2,6 @@
 
 ## [Jenkins job configuration](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Jenkins-job-configuration)
 
-## Pipeline description
+## [Pipeline description](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Pipeline-description)
 
-## Scripts 
+## [Scripts](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Scripts) 

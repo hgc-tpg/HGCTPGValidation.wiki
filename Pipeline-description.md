@@ -5,12 +5,12 @@ https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
 
 CleanEnv: the purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
 
-InstallAutoValidationPackage: get the code from https://github.com/hgc-tpg/HGCTPGValidation. This Jenkinsfile and the scripts will be used during the following stages. The name of the branch, in our main job we use the master branch, and the file with the pipeline (“Jenkinsfile”) should be set in the configuration. 
+InstallAutoValidationPackage: get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages. It is set in the Jenkins job configuration. 
 
 
 ## BuildCMSSWTest
 
-During this stage we run the code from the PR. If there are any problems, the job stops. 
+During this stage we install, compile and run the code from the PR. If there are any problems, the job stops. 
 
 The stage has 3 parts:
 
@@ -30,10 +30,10 @@ In the case the PR is done from the origin, the $CHANGE_FORK=“ “.
 - Install the CMSSW working environment and compile : this is done by the script
 /HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_BRANCH $CHANGE_TARGET $LABEL
 
-The script will be described bellow in the scripts description section.
+The script will be presented bellow in the "scripts description" section.
 
 ### QualityChecks
-Any pull request to CMSSW is reviewed against code quality checks. We apply the commands:
+Any pull request to CMSSW is reviewed against code quality checks applying the commands:
 scram build code-checks
 scram build code-format
 
@@ -41,21 +41,21 @@ Several checks are run and changes are applied if it is needed. We check the git
  
 
 ### Produce 
-Onces the Quality checks are done, the “Produce” stage is run using the produceData.sh script: 
+Onces the Quality checks are done successfully, the “Produce” stage is run using the produceData.sh script: 
 HGCTPGValidation/scripts/produceData.sh $LABEL $PROC_MODIFIER
 
-At every new stage, a new environment is created that don’t inherit the environment variables created previously. 
+At every new stage, a new environment is created. It doesn’t inherit the environment variables created previously. 
 That’s why we should again extract the REF_RELEASE with ./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)
 
 
 ## BuildCMSSWRef
 
-In this stage, the validation is done in the reference target branch.
+In this stage, the code build and test is done in the reference target branch from https://github.com/hgc-tpg/cmssw.git.
 The previous stages “Install” and “Produce” are run.
 
-In this case REMOTE="hgc-tpg” because the reference target branch (master or other) is in the https://github.com/hgc-tpg/cmssw.git repository.
+In this case REMOTE="hgc-tpg”.
 
-The “QualityChecks” is not relevant for the reference code study so these checks are not run in this stage.
+The “QualityChecks” is not relevant for the reference code study, so these checks are not run in this stage.
 
 
 ## Display
@@ -68,11 +68,13 @@ In this stage, the data generated during the previous stages are used to create 
 ./test_dir  => the directory containing the data for the fix branch
 ./GIFS => this is the directory where will be placed the images to display on the webpage
  
-The ./GIFS directory is copied to a special directory 
+The ./GIFS directory is copied to a special directory with the name of the PullRequest (PR)
+
 /data/jenkins/workspace/validation_data/PR#/PR#config1
 
 The name of the directory is of great importance for displaying correctly the web page. 
-The last step before displaying the web page on the website is to write the validation_webpages.txt file with the /HGCTPGValidation/scripts/writeToFile.py script. This text file contains all the information about how are organised the webpages and the information to be displayed.  
+
+The last step, before displaying the web page on the website, is to create the validation_webpages.txt file with the /HGCTPGValidation/scripts/writeToFile.py script. This text file contains all the information about how are organised the webpages and the information to be displayed.  
 
 ## Post actions
 

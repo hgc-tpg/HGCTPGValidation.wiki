@@ -2,12 +2,12 @@ This section describes the validation package (https://github.com/hgc-tpg/HGCTPG
 
 There are four directories
 
-Config/
+### Config/
 
 This package contains all the yaml configuration files for the Jenkins multi configuration validation. There is also a python script user_parameters_cfg.py that is 
 used by a standalone validation.
 
-Data/
+### Data/
 
 The package contains some files necessary for displaying histograms on webpages. 
 
@@ -17,7 +17,7 @@ Hgctpgvalidation/
 * Display/ => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
 
 
-Scripts/
+### Scripts/
 
 The package collects all the scripts necessary for running the validation by Jenkins and for the standalone validation. The different scripts will be described in more details in the next section. We present here the general use of these scripts.
 

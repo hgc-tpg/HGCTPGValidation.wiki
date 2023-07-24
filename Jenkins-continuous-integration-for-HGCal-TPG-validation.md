@@ -4,4 +4,7 @@
 
 ## [Pipeline description](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Pipeline-description)
 
+## [Validation package organisation](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Validation-package-organisation)
+
+
 ## [Scripts](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Scripts) 

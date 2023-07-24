@@ -11,7 +11,7 @@ used by a standalone validation.
 
 The package contains some files necessary for displaying histograms on webpages. 
 
-Hgctpgvalidation/
+### Hgctpgvalidation/
 
 * Parameters.py => contains all the parameters and functions used in the standalone validation 
 * Display/ => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.

@@ -1,20 +1,16 @@
-We set up a continuous integration with Jenkins. The aim is 
-- to check all Pull Requests done to https://github.com/hgc-tpg/cmssw
-- install, compile the new code
-- run the validation, produce and display the results.
+We set up a continuous integration (CI) with Jenkins. Two different jobs allow us
+- to validate the HGCAL trigger primitives code in https://github.com/hgc-tpg/cmssw/..../L1Trigger/L1THGCal of CMSSW framework. 
+- to validate the validation code itself https://github.com/hgc-tpg/HGCTPGValidation.
 
-The code used in the Jenkins job and in the validation can be find in the 
-https://github.com/hgc-tpg/HGCTPGValidation
-
-There are two main parts:
-- the Jenkinsfile with the pipeline description
-- the directory /scripts, containing all the scripts used in Jenkinsfile
+The CI flow of each job consists of two main parts:
+* Two jobs created on the Jenkins server and the Jenkinsfile executed by the jobs, the jobs use the same Jenkinsfile
+* The validation code containing all the scripts needed for the validation process
 
 The validation results are available at the URLs:
-- Main validation page
-https://llrhgcaltpgvalidation.in2p3.fr/
+* Validation page of the L1Trigger/L1THGCal of CMSSW => https://validation.llrhgcal.in2p3.fr/prod/
+* Validation of the HGCTPGValidation code => https://validation.llrhgcal.in2p3.fr/valtest/ 
+The two web pages are accessible from outside LLR network.
 
-- Page for test results
-https://test.llrhgcaltpgvalidation.in2p3.fr/
-
-The two webpages are accessible from outside LLR network.
+The latest version of the CI process includes two main improvements:
+- the validation using multiple configurations
+- the same Jenkinsfile manages the two types of validation mentioned above. 

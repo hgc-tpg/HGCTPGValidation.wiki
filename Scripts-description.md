@@ -34,26 +34,26 @@ This script uses a specific procedure for installing a CMSSW project area. The s
 ### Produce data
 /HGCTPGValidation/scripts/produceData_multiconfiguration.py 
 
-    --subsetconfig ${CONFIG_SUBSET} 
+--subsetconfig ${CONFIG_SUBSET} 
 
-    --label ${LABEL_TEST}
+--label ${LABEL_TEST}
 
 The produceData_multiconfiguration.py script reads the configuration file, invoques cmsDriver tool that uses a set of parameters to create a configuration file and run the CMSSW simulation.
 
 ### Displaying data
 /HGCTPGValidation/scripts/displayHistos.py 
 
-    --subsetconfig ${CONFIG_SUBSET} 
+--subsetconfig ${CONFIG_SUBSET} 
 
-    --refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src 
+--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src 
 
-    --testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src 
+--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src 
 
-    --datadir ${DATA_DIR} 
+--datadir ${DATA_DIR} 
 
-    --prnumber $CHANGE_ID 
+--prnumber $CHANGE_ID 
 
-    --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
+--prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
 
 1. For each configuration creates pictures from histograms, creates a web page and display pictures.
 

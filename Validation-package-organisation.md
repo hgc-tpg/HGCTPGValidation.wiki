@@ -14,14 +14,12 @@ The package contains some files necessary for displaying histograms on webpages.
 Hgctpgvalidation/
 
 Parameters.py => contains all the parameters and functions used in the standalone validation 
+Display/ => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
 
 
 Scripts/
 
 The package collects all the scripts necessary for running the validation by Jenkins and for the standalone validation. The different scripts will be described in more details in the next section. We present here the general use of these scripts.
-Display/ => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
-
-
 
 - Get information from the PullRequest
 

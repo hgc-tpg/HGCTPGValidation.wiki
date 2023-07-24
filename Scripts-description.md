@@ -27,28 +27,16 @@ For more technical information, please check the script.
 
 ### Install the CMSSW environment 
 /HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL
-
 This script uses specific procedure for installing a CMSSW project area. The same script is used for the validation of the target and fix branches.
 
 ### Produce data
-/HGCTPGValidation/scripts/produceData.sh $LABEL $PROC_MODIFIER
+/HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}
 
-The produceData.sh script invoques cmsDriver tool that uses a set of parameters to create a configuration file and run the CMSSW simulation. 
-The parameters are hardcoded. There are two cases depending if the PROC_MODIFIER is empty or not.
+The produceData_multiconfiguration.py script read the configuration file, invoques cmsDriver tool that uses a set of parameters to create a configuration file and run the CMSSW simulation.
 
-### Create the validation_webpages.txt file
-/HGCTPGValidation/scripts/writeToFile.py --dirname $data_dir/PR$CHANGE_ID --prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
+### Displaying data
+/HGCTPGValidation/scripts/displayHistos.py --subsetconfig ${CONFIG_SUBSET} --refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src --testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src --datadir ${DATA_DIR} --prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
 
-The writeToFile python script create and write into a text file. The file validation_webpages.txt is organised as following
-PR# : “Title of the PR” (from “user”, “PR# URL”)
-Dir1 : Title1
-Dir2 : Title2
-……
+1. For each configuration creates pictures from histograms, creates a web page and display pictures.
 
-The first line will be displayed as a title on the webpage. 
-The lines bellow correspond to each configuration. 
-- The first part “Dir1” is the name of the directory containing the images for config1, (given in the “Display” stage of the Jenkins pipeline)
-- The second part “Title1” corresponds to the title that will be displayed on the web page
-“Dir1” and “Title1” can be any. They should be separated with “ : “ 
-
-
+2. Write information about the Pull Request into a file validation_webpages.txt. This file is stored in a uniquely identified repository, specific for every Pull Request validation.

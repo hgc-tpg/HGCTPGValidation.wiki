@@ -1,3 +1,5 @@
+We will present the scripts from functionalities point of view.
+
 ### Extract the release name from reading the target branch name 
 /HGCTPGValidation/scripts/extractReleaseName.sh $CHANGE_TARGET
 

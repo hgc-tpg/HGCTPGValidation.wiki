@@ -9,7 +9,7 @@ used by a standalone validation.
 
 ### Data/
 
-The package contains some files necessary for displaying histograms on webpages. 
+The package contains some files necessary for displaying histograms on web pages. 
 
 ### Hgctpgvalidation/
 
@@ -19,21 +19,25 @@ The package contains some files necessary for displaying histograms on webpages.
 
 ### Scripts/
 
-The package collects all the scripts necessary for running the validation by Jenkins and for the standalone validation. The different scripts will be described in more details in the next section. We present here the general use of these scripts.
+The package collects all the scripts necessary for running the validation by Jenkins and for the standalone validation. The different scripts will be described in more detail in the next section. We present here the general use of these scripts.
 
 - Get information from the PullRequest
 
 extractReleaseName.sh
+
 getScramArch.sh
+
 getcmsswRefBranch.py
+
 get_remoteParam.py
 
 - Main scripts used in the pipeline
 
 installCMSSW.sh => install CMSSW workdir
-produceData_multiconfiguration.py => run the validation 
-displayHistos.py => display results on a web page
 
+produceData_multiconfiguration.py => run the validation
+
+displayHistos.py => display results on a web page
 
 produceData.sh => old version, not used anymore
 

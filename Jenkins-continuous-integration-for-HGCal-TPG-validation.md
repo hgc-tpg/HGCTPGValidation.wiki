@@ -6,5 +6,4 @@
 
 ## [Validation package organisation](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Validation-package-organisation)
 
-
 ## [Scripts description](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Scripts-description)

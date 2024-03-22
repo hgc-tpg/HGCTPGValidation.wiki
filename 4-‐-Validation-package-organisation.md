@@ -43,4 +43,4 @@ standalone_hgctpg_validation.sh => runs the standalone validation
 
 configFunctions.py => this module contains all the functions allowing to process multiconfiguration validation 
 
-### [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3---Pipeline-description)
+### [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description)

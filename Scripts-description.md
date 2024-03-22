@@ -1,4 +1,4 @@
-We will present the scripts from functionalities point of view.
+We will present the scripts from functionalities point of view. All the scripts are in the directory https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts
 
 ### Extract the release name from reading the target branch name 
 /HGCTPGValidation/scripts/extractReleaseName.sh $CHANGE_TARGET

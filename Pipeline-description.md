@@ -28,14 +28,20 @@ https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
 - 'Display'
 
 
+## Set environment variables
+
+This stage sets all the global environment variables names. Most of them are written in the Jenkins System configuration (connect to Jenkins as admin, then go to Manage Jenkins->System).
+For the jobs validating the validation, some variables are set depending on the PR.
+
 ## Initialize
 
-CleanEnv: the purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
+'Clean the working environment': the purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
 
-InstallAutoValidationPackage: get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages. It is set in the Jenkins job configuration. 
+'Install automatic validation package HGCTPGValidation': get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages. It is set in the Jenkins job configuration. 
 
+'Set CMSSW environment variables': in this stage we set CMSSW environment variables depending of job, CMSSW validation or Validation of the validation. 
 
-## BuildCMSSWTest
+## 'Build CMSSW Test release'
 
 During this stage we install, compile and run the code from the PR. If there are any problems, the job stops. 
 
@@ -59,7 +65,7 @@ In the case the PR is done from the origin, the $CHANGE_FORK=“ “.
 
 The script will be presented bellow in the "scripts description" section.
 
-### QualityChecks
+### Quality Checks
 Any pull request to CMSSW is reviewed against code quality checks applying the commands:
 scram build code-checks
 scram build code-format
@@ -68,8 +74,8 @@ Several checks are run and changes are applied if it is needed. We check the git
  
 
 ### Produce 
-Onces the Quality checks are done successfully, the “Produce” stage is run using the produceData.sh script: 
-HGCTPGValidation/scripts/produceData.sh $LABEL $PROC_MODIFIER
+Onces the Quality checks are done successfully, the “Produce” stage is run using the produceData_multiconfiguration.py script: 
+python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}
 
 At every new stage, a new environment is created. It doesn’t inherit the environment variables created previously. 
 That’s why we should again extract the REF_RELEASE with ./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)

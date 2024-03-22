@@ -67,7 +67,9 @@ The script will be presented bellow in the "scripts description" section.
 
 ### Quality Checks
 Any pull request to CMSSW is reviewed against code quality checks applying the commands:
+
 scram build code-checks
+
 scram build code-format
 
 Several checks are run and changes are applied if it is needed. We check the git status. If some changes were applied, the job stops. The author of the PR should re-do the same checks and commit the changes. 
@@ -81,33 +83,21 @@ At every new stage, a new environment is created. It doesn’t inherit the envir
 That’s why we should again extract the REF_RELEASE with ./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)
 
 
-## BuildCMSSWRef
+## 'Build CMSSW Ref release'
 
 In this stage, the code build and test is done in the reference target branch from https://github.com/hgc-tpg/cmssw.git.
-The previous stages “Install” and “Produce” are run.
+The stages “Install” and “Produce” as in the stage 'Build CMSSW Test release' are run.
 
-In this case REMOTE="hgc-tpg”.
-
-The “QualityChecks” is not relevant for the reference code study, so these checks are not run in this stage.
+The “Quality Checks” is not relevant for the reference code study, so these checks are not run in this stage.
 
 
 ## Display
 
-This stage is performed only if the two previous stages, BuildCMSSWTest and BuildCMSSWRef, finished successfully.
+This stage is performed only if the two previous stages, 'Build CMSSW Test release' and 'Build CMSSW Ref release', finished successfully.
 
 In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. This is performed by the script: 
-/HGCTPGValidation/scripts/displayHistos.sh ./ref_dir ./test_dir ./GIFS
-./ref_dir => the directory containing the data file for the reference branch
-./test_dir  => the directory containing the data for the fix branch
-./GIFS => this is the directory where will be placed the images to display on the webpage
- 
-The ./GIFS directory is copied to a special directory with the name of the PullRequest (PR)
 
-/data/jenkins/workspace/validation_data/PR#/PR#config1
-
-The name of the directory is of great importance for displaying correctly the web page. 
-
-The last step, before displaying the web page on the website, is to create the validation_webpages.txt file with the /HGCTPGValidation/scripts/writeToFile.py script. This text file contains all the information about how are organised the webpages and the information to be displayed.  
+python ../HGCTPGValidation/scripts/displayHistos.py --subsetconfig ${CONFIG_SUBSET} --refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src --testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src --datadir ${DATA_DIR} --prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
 
 ## Post actions
 

@@ -12,9 +12,10 @@ The script
 2. Loop over all elements and split them using the IFS (_)
 3. If the element has “CMSSW” string then this element is the name release 
 
-- Get the SCRAM_ARCH
+### Get the SCRAM_ARCH
 CMSSW is based on SCRAM configuration management tool which is available for a given architecture. SCRAM_ARCH is the variable that should be set in order to use the right architecture for our CMSSW release.
 After we getting the name release, we use the following script to extract the scram_arch for the more recent gcc version (if there more than one arches)
+
 /HGCTPGValidation/scripts/getScramArch.sh $REF_RELEASE
 
 The main idea is to use “scram list” command and “grep” to select the lines corresponding to the CMSSW release version we want to use

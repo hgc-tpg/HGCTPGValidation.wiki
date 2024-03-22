@@ -1,5 +1,32 @@
-The pipeline is organised in 4 mains stages each of them divided in sub-stages:
+The pipeline is organised in 5 mains stages each of them divided in sub-stages:
 https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
+
+- 'Set environment variables'
+
+- 'Initialize'
+
+  - 'Clean the working environment'
+
+  - 'Install automatic validation package HGCTPGValidation'
+
+  - 'Set CMSSW environment variables' 
+
+- 'Build CMSSW Test release'
+
+  - 'Install'
+ 
+  - 'Quality Checks'
+
+  - 'Produce'
+
+- 'Build CMSSW Ref release'
+
+  - 'Install'
+
+  - 'Produce'
+
+- 'Display'
+
 
 ## Initialize
 

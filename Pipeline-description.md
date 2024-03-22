@@ -35,11 +35,11 @@ For the jobs validating the validation, some variables are set depending on the 
 
 ## Initialize
 
-'Clean the working environment': the purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
+### 'Clean the working environment': the purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
 
-'Install automatic validation package HGCTPGValidation': get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages. It is set in the Jenkins job configuration. 
+### 'Install automatic validation package HGCTPGValidation': get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages. It is set in the Jenkins job configuration. 
 
-'Set CMSSW environment variables': in this stage we set CMSSW environment variables depending of job, CMSSW validation or Validation of the validation. 
+### 'Set CMSSW environment variables': in this stage we set CMSSW environment variables depending of job, CMSSW validation or Validation of the validation. 
 
 ## 'Build CMSSW Test release'
 

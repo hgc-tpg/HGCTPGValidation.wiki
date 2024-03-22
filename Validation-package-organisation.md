@@ -4,16 +4,14 @@ There are four directories
 
 ### Config/
 
-This package contains all the yaml configuration files for the Jenkins multi configuration validation. There is also a python script user_parameters_cfg.py that is 
-used by a standalone validation.
+This package contains all the yaml configuration files for the standalone and the Jenkins multi configuration validation.
 
 ### Data/
 
-The package contains some files necessary for displaying histograms on web pages. 
+The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists all the histogrames names that are displayed on the web pages.
 
 ### Hgctpgvalidation/
 
-* Parameters.py => contains all the parameters and functions used in the standalone validation 
 * Display/ => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
 
 
@@ -27,7 +25,7 @@ extractReleaseName.sh
 
 getScramArch.sh
 
-getcmsswRefBranch.py
+get_cmsswRefBranch.py
 
 get_remoteParam.py
 
@@ -39,13 +37,10 @@ produceData_multiconfiguration.py => run the validation
 
 displayHistos.py => display results on a web page
 
-produceData.sh => old version, not used anymore
-
-displayHistos.sh => displaying the results in the standalone validation
+standalone_hgctpg_validation.sh => runs the standalone validation
 
 - Help scripts
 
-configFunctions.py => this module contains all the functions allowing to process multiconfiguration validation
-writeToFile.py => old script 
+configFunctions.py => this module contains all the functions allowing to process multiconfiguration validation 
 
 ### [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/wiki/Pipeline-description)

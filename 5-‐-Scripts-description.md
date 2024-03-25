@@ -23,6 +23,7 @@ The main idea is to use “scram list” command and “grep” to select the li
 2. grep -w show the lines that match exactly to the release name # for ex. we'll see the lines only for CMSSW_12_2_0, not for the pre-releases
 3. Write all lines into a text file
 4. Loop over all the lines in the file
+
 Every line has the form
 CMSSW    CMSSW_12_2_0       /cvmfs/cms.cern.ch/slc7_amd64_gcc10/cms/cmssw/CMSSW_12_2_0
 

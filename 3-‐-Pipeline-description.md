@@ -35,13 +35,13 @@ For the jobs validating the validation, some variables are set depending on the 
 
 ## Initialize
 
-### 'Clean the working environment'
+### Clean the working environment
 The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
 
-### 'Install automatic validation package HGCTPGValidation' 
+### Install automatic validation package HGCTPGValidation
 Get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages. It is set in the Jenkins job configuration. 
 
-### 'Set CMSSW environment variables'
+### Set CMSSW environment variables
 In this stage we set CMSSW environment variables depending of the job: CMSSW validation or Validation of the validation. 
 
 For the both types of jobs we set:
@@ -58,7 +58,7 @@ REF_BRANCH
 
 BASE_REMOTE.
 
-## 'Build CMSSW Test release'
+## Build CMSSW Test release
 
 During this stage we install, compile and run the code from the PR. If there are any problems, the job stops. 
 
@@ -109,7 +109,7 @@ That’s why we should again extract the REF_RELEASE with
 ``./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)``
 
 
-## 'Build CMSSW Ref release'
+## Build CMSSW Ref release
 
 In this stage, the code build and test is done in the reference target branch from https://github.com/hgc-tpg/cmssw.git.
 The stages “Install” and “Produce” as in the stage 'Build CMSSW Test release' are run.

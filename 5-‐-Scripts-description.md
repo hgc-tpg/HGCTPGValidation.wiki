@@ -9,14 +9,14 @@ The target branch name in hgc-tpg/cmssw.git always has the form
 
 The script 
 1. splits the branch target name using the Internal Field Separator (IFS) (-),  
-2. Loops over all elements and split them using the IFS (_)
-3. If the element has “CMSSW” string then this element is the name release 
+2. loops over all elements and split them using the IFS (_)
+3. if the element has “CMSSW” string then this element is the name release 
 
-### Get the SCRAM_ARCH
+### Get the SCRAM_ARCH 
 CMSSW is based on SCRAM configuration management tool which is available for a given architecture. SCRAM_ARCH is the variable that should be set in order to use the right architecture for our CMSSW release.
 After getting the name release, we use the following script to extract the scram_arch for the more recent gcc version (if there more than one arches)
 
-/HGCTPGValidation/scripts/getScramArch.sh $REF_RELEASE
+``/HGCTPGValidation/scripts/getScramArch.sh $REF_RELEASE``
 
 The main idea is to use “scram list” command and “grep” to select the lines corresponding to the CMSSW release version we want to use
 1. scram list -c display the result in a simple lines, 
@@ -31,20 +31,20 @@ Every line has the form
 For more technical information, please check the script.
 
 ### Install the CMSSW environment 
-/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL
+``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
 This script uses a specific procedure for installing a CMSSW project area. The same script is used for the validation of the target and fix branches.
 
 ### Produce data
-/HGCTPGValidation/scripts/produceData_multiconfiguration.py 
+``/HGCTPGValidation/scripts/produceData_multiconfiguration.py 
 
 --subsetconfig ${CONFIG_SUBSET} 
 
---label ${LABEL_TEST}
+--label ${LABEL_TEST}``
 
 The produceData_multiconfiguration.py script reads the configuration file, invoques cmsDriver tool that uses a set of parameters to create a configuration file and run the CMSSW simulation.
 
 ### Displaying data
-/HGCTPGValidation/scripts/displayHistos.py 
+``/HGCTPGValidation/scripts/displayHistos.py 
 
 --subsetconfig ${CONFIG_SUBSET} 
 
@@ -56,7 +56,7 @@ The produceData_multiconfiguration.py script reads the configuration file, invoq
 
 --prnumber $CHANGE_ID 
 
---prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
+--prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"``
 
 1. For each configuration creates pictures from histograms, creates a web page and display pictures.
 

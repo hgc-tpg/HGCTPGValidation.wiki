@@ -5,7 +5,6 @@ We will present the scripts from functionalities point of view. All the scripts 
 
 The target branch name in hgc-tpg/cmssw.git always has the form
 
-``hgc-tpg-CMSSW_X_Y``
 ``hgc-tpg-devel-CMSSW_X_Y``
 
 The script 

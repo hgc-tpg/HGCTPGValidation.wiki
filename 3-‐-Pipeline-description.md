@@ -60,6 +60,7 @@ The target branch name is given by the Jenkins variable $CHANGE_TARGET
 /HGCTPGValidation/scripts/getScramArch.sh
 
 - Get the remote name
+
 The PR can be done from a fork (Jenkins variable $CHANGE_FORK) or from the origine, which is hgc-tpg.
 In the case the PR is done from the origin, the $CHANGE_FORK=“ “.
 

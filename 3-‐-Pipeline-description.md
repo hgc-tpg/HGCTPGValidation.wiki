@@ -86,7 +86,7 @@ Onces the stage "Quality checks" is done successfully, the “Produce” stage i
 The script is performed for a particular set of configurations given with:
 ``--subsetconfig ${CONFIG_SUBSET}"
 
-and for the "test" or "ref" release, --label ${LABEL_TEST} or --label ${LABEL_REF}.
+and for the "test" or "ref" release, ``--label ${LABEL_TEST}`` or ``--label ${LABEL_REF}``.
 
 It is important to notice that at every new stage, a new environment is created. It doesn’t inherit the environment variables created previously. 
 That’s why we should again extract the REF_RELEASE with ./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)

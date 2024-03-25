@@ -9,7 +9,7 @@ The target branch name in hgc-tpg/cmssw.git always has the form
 
 The script 
 1. splits the branch target name using the Internal Field Separator (IFS) (-),  
-2. Loop over all elements and split them using the IFS (_)
+2. Loops over all elements and split them using the IFS (_)
 3. If the element has “CMSSW” string then this element is the name release 
 
 ### Get the SCRAM_ARCH

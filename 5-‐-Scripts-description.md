@@ -58,4 +58,4 @@ The produceData_multiconfiguration.py script reads the configuration file, invoq
 
 1. For each configuration creates pictures from histograms, creates a web page and display pictures.
 
-2. Write information about the Pull Request into a file validation_webpages.txt. This file is stored in a uniquely identified repository, specific for every Pull Request validation.
+2. Write information about the Pull Request into a file validation_webpages.txt. This file is stored in a uniquely identified directory, specific for every Pull Request validation.

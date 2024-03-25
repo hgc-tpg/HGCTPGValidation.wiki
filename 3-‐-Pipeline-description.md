@@ -61,10 +61,27 @@ BASE_REMOTE.
 | Job type             | CMSSW validation | Validation of the validation |
 | :------------------- | :--------------: | ---------------------------: |
 | Variables            |   REF_RELEASE    | REF_RELEASE                  |
-| ^ ^                    |   SCRAM_ARCH     | SCRAM_ARCH                   |
-| ^ ^                    |   REMOTE         | REMOTE                       |
+|                      |   SCRAM_ARCH     | SCRAM_ARCH                   |
+|                      |   REMOTE         | REMOTE                       |
 |                      |                  | BASE_REMOTE                  |
 |                      |                  | REF_BRANCH                   |
+
+
+| Job type | CMSSW validation | Validation of the validation |
+| --- | --- | --- |
+| 
+**Variables** 
+
+ | REF\_RELEASE  | REF\_RELEASE |
+| SCRAM\_ARCH | SCRAM\_ARCH |
+| 
+
+REMOTE 
+
+ | REMOTE  |
+| BASE\_REMOTE |
+|   | REF\_BRANCH  |
+
 
 ## Build CMSSW Test release
 

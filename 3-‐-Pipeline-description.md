@@ -58,6 +58,14 @@ REF_BRANCH
 
 BASE_REMOTE.
 
+| Job type             | CMSSW validation | Validation of the validation |
+| :------------------- | :--------------: | ---------------------------: |
+| Variables            |   REF_RELEASE    | REF_RELEASE                  |
+|                      |   SCRAM_ARCH     | SCRAM_ARCH                   |
+|                      |   REMOTE         | REMOTE                       |
+|                      |                  | BASE_REMOTE                  |
+|                      |                  | REF_BRANCH                  |
+
 ## Build CMSSW Test release
 
 During this stage we install, compile and run the code from the PR. If there are any problems, the job stops. 

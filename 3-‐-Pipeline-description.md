@@ -100,7 +100,12 @@ This stage is performed only if the two previous stages, 'Build CMSSW Test relea
 
 In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. This is performed by the script: 
 
-python ../HGCTPGValidation/scripts/displayHistos.py --subsetconfig ${CONFIG_SUBSET} --refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src --testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src --datadir ${DATA_DIR} --prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
+``python ../HGCTPGValidation/scripts/displayHistos.py --subsetconfig ${CONFIG_SUBSET}``
+``--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src``
+``--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src --datadir ${DATA_DIR}``
+``--prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"``
+
+
 
 ## Post actions
 

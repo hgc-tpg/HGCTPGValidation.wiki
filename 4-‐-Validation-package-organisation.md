@@ -37,6 +37,8 @@ produceData_multiconfiguration.py => run the validation
 
 displayHistos.py => display results on a web page
 
+- Standalone validation
+
 standalone_hgctpg_validation.sh => runs the standalone validation
 
 - Help scripts

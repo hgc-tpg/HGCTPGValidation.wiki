@@ -25,6 +25,7 @@ The main idea is to use “scram list” command and “grep” to select the li
 4. Loop over all the lines in the file
 
 Every line has the form
+
 CMSSW    CMSSW_12_2_0       /cvmfs/cms.cern.ch/slc7_amd64_gcc10/cms/cmssw/CMSSW_12_2_0
 
 For more technical information, please check the script.

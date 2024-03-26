@@ -1,4 +1,11 @@
+The configuration of the jobs is essential in Jenkins continuous integration. 
+There are two mains parts,
 
+- Branch Sources: repository to be scanned 
+
+and 
+
+- Build Configuration: gives the information of the Jenkinsfile.
 
 * HGC TPG CMSSW Validation
 

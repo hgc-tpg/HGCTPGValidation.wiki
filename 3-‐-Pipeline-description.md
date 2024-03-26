@@ -30,7 +30,25 @@ https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
 
 ## Set environment variables
 
-This stage sets all the global environment variables names. Most of them are written in the Jenkins System configuration (connect to Jenkins as admin, then go to Manage Jenkins->System).
+This stage sets all the global environment variables names. 
+
+EMAIL_TO
+
+BASE_REMOTE
+
+REMOTE_HGCTPGVAL
+
+BRANCH_HGCTPGVAL
+
+CHANGE_TARGET_HGCTPGVAL
+
+DATA_DIR
+
+WEBPAGES_VAL
+
+JOB_FLAG
+
+We assign them variables written in the Jenkins System configuration (connect to Jenkins as admin, then go to Manage Jenkins->System).
 For the jobs validating the validation, some variables are set depending on the PR.
 
 ## Initialize

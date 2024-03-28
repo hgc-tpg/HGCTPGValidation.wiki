@@ -148,7 +148,7 @@ The “Quality Checks” is not relevant for the reference code study, so these 
 
 This stage is performed only if the two previous stages, 'Build CMSSW Test release' and 'Build CMSSW Ref release', finished successfully.
 
-In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. This is performed by the script: 
+In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. This is performed by the script /HGCTPGValidation/scripts/displayHistos.py: 
 
 ``python ../HGCTPGValidation/scripts/displayHistos.py --subsetconfig ${CONFIG_SUBSET}``
 
@@ -160,6 +160,17 @@ In this stage, the data generated during the previous stages are used to create 
 
 ``--prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"``
 
+--subsetconfig ${CONFIG_SUBSET} is the name of the configuration set
+
+--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src is the CMSSW reference working directory
+
+--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src is the CMSSW test working directory
+
+--datadir ${DATA_DIR} gives the name directory where the generated pictures are stored 
+
+The PR number and title are given with the two last arguments, they will be displayed on the web page.
+
+ 
 
 
 ## Post actions

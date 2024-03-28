@@ -13,11 +13,8 @@ The CI flow of each job has two main parts:
 * The validation code containing all the scripts needed for the validation process
 
 
+The validation gives the possibilities to run over multiple configuration subsets. Each subset includes a pair of configurations, for the test and for the reference releases. The files defining the subsets and the configurations are in the package HGCTPGValidation/config.
+
 The validation results are available at the URLs:
 * Validation page of the L1Trigger/L1THGCal of CMSSW => https://validation.llrhgcal.in2p3.fr/prod/
 * Validation of the HGCTPGValidation code => https://validation.llrhgcal.in2p3.fr/valtest/ 
-
-
-The latest version of the CI process includes two main improvements:
-- the validation using multiple configurations
-- the same Jenkinsfile manages the two types of validation mentioned above. 

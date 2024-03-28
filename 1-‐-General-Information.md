@@ -6,7 +6,7 @@ The main idea of the validation is to compare a “reference release” with a �
 
 So, the validation of CMSSW code consists of comparing two sets of results. Each set is characterised by a CMSSW version, a GitHub remote and a particular branch using a validation code of hgc-tpg/master branch. The CMSSW release version is automatically detected from the target branch of the Pull Request. The same CMSSW version is used for the “reference” and for the “test” release. 
 
-The validation of the code of validation uses the same CMSSW release and the same remote/branch. These information are given in the configuration file HGCTPGValidation/config/job_val_params.yaml.
+The validation of the code of validation uses the same CMSSW release and the same remote/branch for both reference and test sets. These information are given in the configuration file HGCTPGValidation/config/job_val_params.yaml.
 
 The CI flow of each job has two main parts:
 * A Jenkinsfile executed by the jobs

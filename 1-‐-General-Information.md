@@ -16,7 +16,6 @@ The CI flow of each job has two main parts:
 The validation results are available at the URLs:
 * Validation page of the L1Trigger/L1THGCal of CMSSW => https://validation.llrhgcal.in2p3.fr/prod/
 * Validation of the HGCTPGValidation code => https://validation.llrhgcal.in2p3.fr/valtest/ 
-The two web pages are accessible from outside LLR network.
 
 
 The latest version of the CI process includes two main improvements:

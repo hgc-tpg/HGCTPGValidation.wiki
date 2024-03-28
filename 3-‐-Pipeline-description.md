@@ -148,29 +148,17 @@ The “Quality Checks” is not relevant for the reference code study, so these 
 
 This stage is performed only if the two previous stages, 'Build CMSSW Test release' and 'Build CMSSW Ref release', finished successfully.
 
-In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. This is performed by the script /HGCTPGValidation/scripts/displayHistos.py: 
+In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. This is performed by the script /HGCTPGValidation/scripts/displayHistos.py that takes the following arguments:
 
-``python ../HGCTPGValidation/scripts/displayHistos.py --subsetconfig ${CONFIG_SUBSET}``
+``--subsetconfig ${CONFIG_SUBSET}`` is the name of the configuration set
 
-``--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src``
+``--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src`` is the CMSSW reference working directory
 
-``--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src``
+``--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src`` is the CMSSW test working directory
 
-``--datadir ${DATA_DIR}``
+``--datadir ${DATA_DIR}`` gives the name directory where the generated pictures are stored 
 
-``--prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"``
-
---subsetconfig ${CONFIG_SUBSET} is the name of the configuration set
-
---refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src is the CMSSW reference working directory
-
---testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src is the CMSSW test working directory
-
---datadir ${DATA_DIR} gives the name directory where the generated pictures are stored 
-
-The PR number and title are given with the two last arguments, they will be displayed on the web page.
-
- 
+``--prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"`` are the PR number and title are given with the two last arguments, they will be displayed on the web page.
 
 
 ## Post actions

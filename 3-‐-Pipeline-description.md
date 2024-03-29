@@ -54,10 +54,10 @@ For the jobs validating the validation, some variables are set depending on the 
 ## Initialize
 
 ### Clean the working environment
-The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (/data/jenkins/workspace/validation_data/PR$CHANGE_ID ) in the case it was created during a previous build. 
+The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build. 
 
 ### Install automatic validation package HGCTPGValidation
-Get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Jenkinsfile from this package and the scripts, will be used during the following stages.
+The next sequence is very important for the validation process as we get the validation code from ``https://github.com/hgc-tpg/HGCTPGValidation``. The scripts from this package will be used during the following stages.
 
 ### Set CMSSW environment variables
 In this stage we set CMSSW environment variables depending of the job: CMSSW validation or Validation of the validation. 
@@ -83,19 +83,19 @@ The stage has 3 parts:
 ### Install
 The purpose of this stage is to install CMSSW work directory and compile the code.
 There are the following steps:
-- Extract the release name from the target branch using the script HGCTPGValidation/scripts/extractReleaseName.sh
-The target branch name is given by the Jenkins variable $CHANGE_TARGET
+- Extract the release name from the target branch using the script ``HGCTPGValidation/scripts/extractReleaseName.sh``
+The target branch name is given by the Jenkins variable ``$CHANGE_TARGET``
 
 -  Extract the SCRAM_ARCH from the reference release name. This is done by the script
-/HGCTPGValidation/scripts/getScramArch.sh
+``/HGCTPGValidation/scripts/getScramArch.sh``
 
 - Get the remote name
 
-The PR can be done from a fork (Jenkins variable $CHANGE_FORK) or from the origine, which is hgc-tpg.
-In the case the PR is done from the origin, the $CHANGE_FORK=“ “.
+The PR can be done from a fork (Jenkins variable ``$CHANGE_FORK``) or from the origine, which is hgc-tpg.
+In the case the PR is done from the origin, the ``$CHANGE_FORK=“ “``.
 
 - Install the CMSSW working environment and compile : this is done by the script
-/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_BRANCH $CHANGE_TARGET $LABEL
+``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_BRANCH $CHANGE_TARGET $LABEL``
 
 The script will be presented bellow in the "scripts description" section.
 

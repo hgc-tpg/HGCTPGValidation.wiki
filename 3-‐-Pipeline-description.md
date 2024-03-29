@@ -62,27 +62,16 @@ Get the validation code from https://github.com/hgc-tpg/HGCTPGValidation. The Je
 ### Set CMSSW environment variables
 In this stage we set CMSSW environment variables depending of the job: CMSSW validation or Validation of the validation. 
 
-For the both types of jobs we set:
+For the both types of jobs we have a set of variables:
 
-REF_RELEASE
 
-SCRAM_ARCH
-
-REMOTE
-
-For the Validation of the validation job we have to get also:
-
-REF_BRANCH
-
-BASE_REMOTE.
-
-| Job type             | CMSSW validation | Validation of the validation |
-| :------------------- | :--------------: | ---------------------------: |
-| Variables            |   REF_RELEASE    | REF_RELEASE                  |
-|                      |   SCRAM_ARCH     | SCRAM_ARCH                   |
-|                      |   REMOTE         | REMOTE                       |
-|                      |                  | BASE_REMOTE                  |
-|                      |                  | REF_BRANCH                   |
+| CMSSW validation | Validation of the validation |
+| :-------------- | ---------------------------: |
+|   REF_RELEASE    | REF_RELEASE                  |
+|   SCRAM_ARCH     | SCRAM_ARCH                   |
+|   REMOTE         | REMOTE                       |
+|                  | BASE_REMOTE                  |
+|                  | REF_BRANCH                   |
 
 
 ## Build CMSSW Test release

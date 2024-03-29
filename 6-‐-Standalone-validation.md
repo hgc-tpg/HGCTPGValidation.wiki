@@ -8,18 +8,28 @@ The user should give some environment variables in the file ``/HGCTPGValidation/
 Variables relative to the CMSSW code target (reference) and change (test) branches:
 
 ``SCRAM_ARCH``
+
+
 ``REF_RELEASE``
+
 ``BASE_REMOTE``
+
 ``REMOTE``
+
 ``CHANGE_BRANCH``
+
 ``CHANGE_TARGET``
+
 ``CONFIG_SUBSET``
 
 ``CHANGE_ID``
+
 ``WEBPAGE_TITLE``
 
 ``LABEL_TEST='test'``
+
 ``LABEL_REF='ref'``
+
 ``DATA_DIR``
 
 As these variables are chosen by the user, one can validate the changes in the CMSSW code, or in the validation code.

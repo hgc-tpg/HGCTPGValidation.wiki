@@ -59,4 +59,4 @@ The produceData_multiconfiguration.py script reads the configuration file, invoq
 
 ### Standalone validation
 The validation can be run in standalone mode. The relevent script is:
-``[standalone_hgctpg_validation.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/standalone_hgctpg_validation.sh)" 
+[standalone_hgctpg_validation.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/standalone_hgctpg_validation.sh) 

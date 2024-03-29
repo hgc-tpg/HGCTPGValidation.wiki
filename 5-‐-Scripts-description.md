@@ -56,3 +56,7 @@ The produceData_multiconfiguration.py script reads the configuration file, invoq
 1. For each configuration creates pictures from histograms, creates a web page and displays pictures.
 
 2. Writes information about the Pull Request into a file validation_webpages.txt. This file is stored in a uniquely identified directory, specific for every Pull Request validation.
+
+### Standalone validation
+The validation can be run in standalone mode. The relevent script is:
+``[standalone_hgctpg_validation.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/standalone_hgctpg_validation.sh)" 

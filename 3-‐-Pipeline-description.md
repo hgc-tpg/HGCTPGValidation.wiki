@@ -110,12 +110,12 @@ Several checks are run and changes are applied if it is needed. We check the git
  
 
 ### Produce 
-Once the stage "Quality checks" is done successfully, the “Produce” stage is run for the "test release" over all the configuration sets given with "--subsetconfig ${CONFIG_SUBSET}":
+Once the stage "Quality checks" is done successfully, the “Produce” stage is run for the "test release" over all the configuration sets given with the argument "--subsetconfig ${CONFIG_SUBSET}":
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 
 
-It is important to notice that at every new stage, a new environment is created. It doesn’t inherit the environment variables created previously. 
+It is important to notice that at every new stage a new environment is created. It doesn’t inherit the environment variables created previously. 
 That’s why we should again extract the REF_RELEASE with 
 
 ``./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)``

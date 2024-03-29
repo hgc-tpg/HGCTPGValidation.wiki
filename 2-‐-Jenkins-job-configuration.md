@@ -5,7 +5,7 @@ There are two main parts,
 
 and 
 
-- Build Configuration: gives the information of the Jenkinsfile via the Remote Jenkinsfile Provider Plugin, tihs information include a repository URL and the name of the Jenkinsfile.
+- Build Configuration: gives the information of the Jenkinsfile via the Remote Jenkinsfile Provider Plugin, tihs information includes a repository URL and the name of the Jenkinsfile.
 
  
 

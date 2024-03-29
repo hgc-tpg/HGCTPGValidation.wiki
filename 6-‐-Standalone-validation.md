@@ -9,7 +9,6 @@ Variables relative to the CMSSW code target (reference) and change (test) branch
 
 ``SCRAM_ARCH``
 
-
 ``REF_RELEASE``
 
 ``BASE_REMOTE``
@@ -32,4 +31,4 @@ Variables relative to the CMSSW code target (reference) and change (test) branch
 
 ``DATA_DIR``
 
-As these variables are chosen by the user, one can validate the changes in the CMSSW code, or in the validation code.
+The validation code is installed by the user before running the standalone validation, so one can validate the changes in the CMSSW code or in the validation code.

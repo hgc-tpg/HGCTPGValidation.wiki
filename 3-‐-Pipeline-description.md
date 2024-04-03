@@ -1,37 +1,38 @@
 The pipeline is organised in 5 mains stages each of them divided in sub-stages:
 https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
 
-- 'Set environment variables'
+- Set environment variables
 
-- 'Initialize'
+- Initialize
 
-  - 'Clean the working environment'
+  - Clean the working environment
 
-  - 'Install automatic validation package HGCTPGValidation'
+  - Install automatic validation package HGCTPGValidation
 
-  - 'Set CMSSW environment variables' 
+  - Set CMSSW environment variables
 
-- 'Build CMSSW Test release'
+- Build CMSSW Test release
 
-  - 'Install'
+  - Install
  
-  - 'Quality Checks'
+  - Quality Checks
 
-  - 'Produce'
+  - Produce
 
-- 'Build CMSSW Ref release'
+- Build CMSSW Ref release
 
-  - 'Install'
+  - Install
 
-  - 'Produce'
+  - Produce
 
-- 'Display'
+- Display
 
 
 ## Set environment variables
 
-This stage sets all the global environment variables names. 
+This stage sets all the global environment variables:
 
+```
 EMAIL_TO
 
 BASE_REMOTE
@@ -47,8 +48,10 @@ DATA_DIR
 WEBPAGES_VAL
 
 JOB_FLAG
+```
 
-We assign them variables written in the Jenkins System configuration (connect to Jenkins as admin, then go to Manage Jenkins->System).
+The values these variables get are defined in the Jenkins System configuration. To change these values, please connect to Jenkins as administrator, then go to Manage Jenkins->System.
+
 For the jobs validating the validation, some variables are set depending on the PR.
 
 ## Initialize

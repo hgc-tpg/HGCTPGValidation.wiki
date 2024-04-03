@@ -1,11 +1,14 @@
+## General presentation
+
 The HGCal TPG validation can be run in standalone mode with the script
 ``/HGCTPGValidation/scripts/standalone_hgctpg_validation.sh``
 
 It is similar to the Jenkins pipeline and uses the same scripts and configuration files for the simulation.
 
-The user should give some environment variables in the file ``/HGCTPGValidation/config/user_envvar.sh``. They correspond to the environment variables defined in the stages 'Set environment variables' and 'Build CMSSW Test release' of the Jenkins pipeline.
 
-Variables relative to the CMSSW code target (reference) and change (test) branches:
+## Specificity regarding the Jenkins validation
+ 
+The standalone validation uses the same environment variables as the Jenkins validation, but they are set in the [configuration file](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/user_envvar.sh) ``/HGCTPGValidation/config/user_envvar.sh``:
 
 ``SCRAM_ARCH``
 

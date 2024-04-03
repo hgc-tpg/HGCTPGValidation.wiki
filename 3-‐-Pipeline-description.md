@@ -1,5 +1,4 @@
-The pipeline is organised in 5 mains stages each of them divided in sub-stages:
-https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile
+[The pipeline](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile) is organised in 5 mains stages each of them divided in sub-stages:
 
 - Set environment variables
 

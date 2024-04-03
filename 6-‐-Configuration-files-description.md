@@ -13,11 +13,18 @@ In the example bellow, we have two pairs of configurations, the first one uses t
 The configurations are described in yaml files and stored in the directory HGCTPGValidation/config/.
 
 ---
+
 `subsetName: default subset`
+
 `description: Default set of comparisons`
+
 `configuration:`
+
     `- ref: default`
+
       `test: default`
+
     `- ref: bcstc`
+
       `test: bcstc`
 

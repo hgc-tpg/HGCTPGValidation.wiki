@@ -14,17 +14,17 @@ The configurations are described in yaml files and stored in the directory HGCTP
 
 ---
 
-`subsetName: default subset`
+`subsetName: default subset
 
-`description: Default set of comparisons`
+description: Default set of comparisons
 
-`configuration:`
+configuration:
 
-    `- ref: default`
+    - ref: default
 
-      `test: default`
+      test: default
 
-    `- ref: bcstc`
+    - ref: bcstc
 
-      `test: bcstc`
+      test: bcstc`
 

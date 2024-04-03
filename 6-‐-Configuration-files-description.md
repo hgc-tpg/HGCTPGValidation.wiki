@@ -26,5 +26,5 @@ configuration:
 
     - ref: bcstc
 
-      test: bcstc`
+      test: bcstc
 

@@ -8,7 +8,7 @@ It is similar to the Jenkins pipeline and uses the same scripts and configuratio
 
 ## Specificity regarding the Jenkins validation
  
-The standalone validation uses the same environment variables as the Jenkins validation, but they are set in the [configuration file](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/user_envvar.sh) ``/HGCTPGValidation/config/user_envvar.sh``:
+The standalone validation uses the same [environment variables](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description#set-environment-variables) and [CMSSW variables](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description#set-cmssw-environment-variables) as the Jenkins validation, but they are set in the [configuration file](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/user_envvar.sh) ``/HGCTPGValidation/config/user_envvar.sh``:
 
 ``SCRAM_ARCH``
 

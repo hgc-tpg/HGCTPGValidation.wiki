@@ -155,4 +155,4 @@ All the histograms are defined in the file HGCTPGValidation/data/HGCALTriggerPri
 
 ## Post actions
 
-At the end of the pipeline, there is a post section allowing to send an email to report the success or the failure of the job.
+At the end of the pipeline, a post section allows to perform several actions depending on the job status. In the case of success or failure, an email is sent to the administrator of the HGCal TPG validation. Regardless of the completion status of the Pipeline, some information about the Jenkins job are printed on the Jenkins console output and into a logfile.

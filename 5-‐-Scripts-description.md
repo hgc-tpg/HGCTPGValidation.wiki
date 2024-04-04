@@ -52,6 +52,9 @@ The script ``produceData_multiconfiguration.py`` runs the THGCAl TPG simulation 
 The configurations to be used in the CMSSW simulation are given in the subset configuration file ``${CONFIG_SUBSET}``. 
 
 ### Displaying data
+
+``displayHistos.py`` script is called in the last stage ``Display`` of the pipeline. It takes several arguments relative to the reference and test releases validation. The aim is to compare the histograms from both validations.
+
 ``/HGCTPGValidation/scripts/displayHistos.py  --subsetconfig ${CONFIG_SUBSET}``
 
 ``--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src``
@@ -62,9 +65,6 @@ The configurations to be used in the CMSSW simulation are given in the subset co
 
 ``--prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"``
 
-1. For each configuration creates pictures from histograms, creates a web page and displays pictures.
-
-2. Writes information about the Pull Request into a file validation_webpages.txt. This file is stored in a uniquely identified directory, specific for every Pull Request validation.
 
 ### Standalone validation
 The validation can be run in standalone mode. The relevent script is:

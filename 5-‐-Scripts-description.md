@@ -19,17 +19,21 @@ After getting the name release, we use the following script to extract the ``$SC
 
 ``/HGCTPGValidation/scripts/getScramArch.sh $REF_RELEASE``
 
-The main idea is to use “scram list” command and “grep” to select the lines corresponding to the CMSSW release version we want to use
-1. scram list -c display the result in a simple lines, 
-2. grep -w show the lines that match exactly to the release name # for ex. we'll see the lines only for CMSSW_12_2_0, not for the pre-releases
-3. Write all lines into a text file
-4. Loop over all the lines in the file
+The main idea is to use ``scram list`` command and ``grep`` to select the lines corresponding to the CMSSW release version we want to use
+
+1. scram list -c display the result in a simple lines
 
 Every line has the form
 
 ``CMSSW    CMSSW_12_2_0       /cvmfs/cms.cern.ch/slc7_amd64_gcc10/cms/cmssw/CMSSW_12_2_0``
 
-For more technical information, please check the script.
+2. grep -w shows the lines that match exactly to the release name # for ex. we'll see the lines only for CMSSW_12_2_0, not for the pre-releases
+
+3. Write all lines into a text file
+
+4. Loop over all the lines in the file
+
+For more information, please check the script.
 
 ### Install the CMSSW environment 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``

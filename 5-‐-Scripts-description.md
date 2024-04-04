@@ -1,7 +1,7 @@
 We will present the scripts from functionalities point of view. All the scripts are in the directory https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts
 
 ### Extract the release name from the target branch name 
-This script is called in the stage ``Set CMSSW environment variables`` of the pipeline. It takes the target branch ``$CHANGE_TARGET`` as argument and return the release name ``$REF_RELEASE``:
+This script is called in the stage ``Set CMSSW environment variables`` of the pipeline. It takes the target branch ``$CHANGE_TARGET`` as argument and return the CMSSW release version ``$REF_RELEASE``:
 
 ``/HGCTPGValidation/scripts/extractReleaseName.sh $CHANGE_TARGET``
 
@@ -35,17 +35,21 @@ Every line has the form
 
 For more information, please check the script.
 
-### Install the CMSSW environment 
+### Install the CMSSW environment
+
+This script is called in two stages ``Build CMSSW Test release`` and ``Build CMSSW Ref release`` for the validation of the target and fix branches. The aim is to install a working directory based on the CMSSW release version extracted with the script ``extractReleaseName.sh``.
+
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
 
-This script uses a specific procedure for installing a CMSSW project area. The same script is used for the validation of the target and fix branches.
-
 ### Produce data
+
+The script ``produceData_multiconfiguration.py`` runs the THGCAl TPG simulation in the CMSSW working directory previously created, then perform the validation.
+
 ``/HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET}``
 
 ``--label ${LABEL_TEST}``
 
-The produceData_multiconfiguration.py script reads the configuration file, invoques cmsDriver tool that uses a set of parameters to create a configuration file and run the CMSSW simulation.
+The configurations to be used in the CMSSW simulation are given in the subset configuration file ``${CONFIG_SUBSET}``. 
 
 ### Displaying data
 ``/HGCTPGValidation/scripts/displayHistos.py  --subsetconfig ${CONFIG_SUBSET}``

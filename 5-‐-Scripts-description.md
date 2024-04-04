@@ -7,7 +7,8 @@ This script is called in the stage ``Set CMSSW environment variables`` of the pi
 
 The target branch name in hgc-tpg/cmssw.git always has the form ``hgc-tpg-devel-CMSSW_X_Y``
 
-The script 
+The script performs three tasks:
+
 1. splits the branch target name using the Internal Field Separator (IFS) (-),  
 2. loops over all elements and split them using the IFS (_)
 3. if the element has “CMSSW” string then this element is the name release 

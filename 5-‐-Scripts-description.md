@@ -1,13 +1,13 @@
 We will present the scripts from functionalities point of view. All the scripts are in the directory https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts
 
-### Extract the release name from reading the target branch name 
-This script is called in the stage ``Set CMSSW environment variables`` of the pipeline. It takes the target branch ``$CHANGE_TARGET`` as argument:
+### Extract the release name from the target branch name 
+This script is called in the stage ``Set CMSSW environment variables`` of the pipeline. It takes the target branch ``$CHANGE_TARGET`` as argument and return the release name ``$REF_RELEASE``:
 
 ``/HGCTPGValidation/scripts/extractReleaseName.sh $CHANGE_TARGET``
 
 The target branch name in hgc-tpg/cmssw.git always has the form ``hgc-tpg-devel-CMSSW_X_Y``
 
-The script performs three tasks:
+The script performs three main tasks:
 
 1. splits the branch target name using the Internal Field Separator (IFS) (-),  
 2. loops over all elements and split them using the IFS (_)

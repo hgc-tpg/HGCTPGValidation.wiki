@@ -1,6 +1,3 @@
-Configuration files
-
-
 ## General presentation 
 
 The HGCAL TPG validation can be run over multiple sets of configurations defined in a yaml file. Each configurations is also described in a separate yaml file stored in the directory [HGCTPGValidation/config/](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/config). 

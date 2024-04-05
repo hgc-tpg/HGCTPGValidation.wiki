@@ -49,5 +49,5 @@ get_remoteParam.py
 
 ### Jenkinsfile
 
-The [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile) used by Jenkins for the continuos integration is set at the root of ``HGCTPGValidation`` package. It is described in [the following twiki page](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description)
+The package [/HGCTPGValidation](https://github.com/hgc-tpg/HGCTPGValidation/tree/master) contains also the [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile) used by Jenkins for the continuos integration. It is described in [the following twiki page](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description)
 

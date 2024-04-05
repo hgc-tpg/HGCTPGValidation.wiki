@@ -1,13 +1,13 @@
-The configuration of the jobs is essential in Jenkins continuous integration. 
-There are two main parts,
+The configuration of the jobs is essential for the Jenkins continuous integration. 
 
-- Branch Sources: repository to be scanned 
+There are two main parts:
+
+- ``Branch Sources``: contains the name of the GitHub repository HTTPS URL to be scanned 
 
 and 
 
-- Build Configuration: gives the information of the Jenkinsfile via the Remote Jenkinsfile Provider Plugin, tihs information includes a repository URL and the name of the Jenkinsfile.
+- ``Build Configuration``: gives information about the Jenkinsfile via the Remote Jenkinsfile Provider Plugin, this includes the name of the Jenkinsfile and the repository URL where it is stored.
 
- 
 
 ## HGC TPG CMSSW Validation
 

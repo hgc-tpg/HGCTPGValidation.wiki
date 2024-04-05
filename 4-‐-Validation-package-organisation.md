@@ -21,6 +21,7 @@ The package collects all the scripts necessary for running the validation by Jen
 
 - Get information from the PullRequest
 
+```
 extractReleaseName.sh
 
 getScramArch.sh
@@ -28,22 +29,23 @@ getScramArch.sh
 get_cmsswRefBranch.py
 
 get_remoteParam.py
+```
 
 - Main scripts used in the pipeline
 
-installCMSSW.sh => install CMSSW workdir
+``installCMSSW.sh`` => install CMSSW workdir
 
-produceData_multiconfiguration.py => run the validation
+``produceData_multiconfiguration.py`` => run the validation
 
-displayHistos.py => display results on a web page
+``displayHistos.py`` => display results on a web page
 
 - Standalone validation
 
-standalone_hgctpg_validation.sh => runs the standalone validation
+``standalone_hgctpg_validation.sh`` => runs the standalone validation
 
 - Help scripts
 
-configFunctions.py => this module contains all the functions allowing to process multiconfiguration validation
+``configFunctions.py`` => this module contains all the functions allowing to process multiconfiguration validation
 
 ### Jenkinsfile
 

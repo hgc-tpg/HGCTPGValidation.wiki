@@ -29,7 +29,7 @@ configuration:
       test: bcstc
 ```
 
-Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed in the CMSSW THGCal TPG simulation while the ``shortName`` and ``longName`` are used for some display purposes. In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml): 
+Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed in the [CMSSW HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for some display purposes. In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml): 
 
 ```
 ---

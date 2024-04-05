@@ -83,4 +83,4 @@ The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.tx
 The validation can be run in standalone mode. The relevent script is:
 [standalone_hgctpg_validation.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/standalone_hgctpg_validation.sh) 
 
-More details about how to run the standalone validation is given at the beginning of the script. 
+More details about how to run it are given at the beginning of the script. 

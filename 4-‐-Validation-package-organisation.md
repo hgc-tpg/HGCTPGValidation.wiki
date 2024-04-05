@@ -19,7 +19,7 @@ The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists a
 
 ``scripts/`` directory collects the scripts necessary for running the validation by Jenkins and for the standalone validation. We present here their general use, more detailed information will be given in the next section.
 
-#### Get information from the PullRequest
+#### - Get information from the PullRequest
 
 ```
 extractReleaseName.sh
@@ -31,7 +31,7 @@ get_cmsswRefBranch.py
 get_remoteParam.py
 ```
 
-#### Main scripts used in the pipeline
+#### - Main scripts used in the pipeline
 
 ``installCMSSW.sh`` => install CMSSW workdir
 
@@ -39,11 +39,11 @@ get_remoteParam.py
 
 ``displayHistos.py`` => display results on a web page
 
-#### Standalone validation
+#### - Standalone validation
 
 ``standalone_hgctpg_validation.sh`` => runs the standalone validation
 
-#### Help scripts
+#### - Help scripts
 
 ``configFunctions.py`` => this module contains all the functions allowing to process multiconfiguration validation
 

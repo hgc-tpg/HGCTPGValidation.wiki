@@ -43,6 +43,9 @@ standalone_hgctpg_validation.sh => runs the standalone validation
 
 - Help scripts
 
-configFunctions.py => this module contains all the functions allowing to process multiconfiguration validation 
+configFunctions.py => this module contains all the functions allowing to process multiconfiguration validation
 
-### [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description)
+### Jenkinsfile
+
+The [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description) used by Jenkins for the continuos integration is set at the root of ``HGCTPGValidation`` package
+

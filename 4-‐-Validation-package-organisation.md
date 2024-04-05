@@ -34,7 +34,7 @@ The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists a
 
 #### - Main scripts used in the pipeline
 
-``installCMSSW.sh`` => install CMSSW workdir
+``installCMSSW.sh`` => installs CMSSW workdir
 
 ``produceData_multiconfiguration.py`` => runs the validation
 

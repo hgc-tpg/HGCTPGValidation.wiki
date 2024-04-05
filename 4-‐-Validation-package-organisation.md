@@ -47,5 +47,5 @@ configFunctions.py => this module contains all the functions allowing to process
 
 ### Jenkinsfile
 
-The [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description) used by Jenkins for the continuos integration is set at the root of ``HGCTPGValidation`` package
+The [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile) used by Jenkins for the continuos integration is set at the root of ``HGCTPGValidation`` package. It is described in [the following twiki page](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description)
 

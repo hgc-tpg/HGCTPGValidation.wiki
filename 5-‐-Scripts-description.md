@@ -39,9 +39,11 @@ For more information, please check the introductory part of the [script](https:/
 
 ### Install the CMSSW environment
 
-This script is called in two stages ``Build CMSSW Test release`` and ``Build CMSSW Ref release`` for the validation of the target and fix branches. The aim is to install a working directory based on the CMSSW release version extracted with the script ``extractReleaseName.sh``.
+The script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) is called in two stages of the pipeline, ``Build CMSSW Test release`` and ``Build CMSSW Ref release``. The aim is to install a working directory for the reference and the test CMSSW code. 
 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
+
+The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_RELEASE``, the remote name ``$REMOTE``, the change branch name ``$CHANGE_TARGET``, the target branch name ``$CHANGE_TARGET``and the label ``$LABEL``ref or test.
 
 ### Produce data
 

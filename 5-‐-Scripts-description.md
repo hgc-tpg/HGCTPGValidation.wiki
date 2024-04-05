@@ -44,10 +44,11 @@ This script is called in two stages ``Build CMSSW Test release`` and ``Build CMS
 ### Produce data
 
 The script ``produceData_multiconfiguration.py`` runs the THGCAl TPG simulation in the CMSSW working directory previously created, then perform the validation.
+```
+/HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET}
 
-``/HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET}``
-
-``--label ${LABEL_TEST}``
+--label ${LABEL_TEST}
+```
 
 The configurations to be used in the CMSSW simulation are given in the subset configuration file ``${CONFIG_SUBSET}``. 
 
@@ -55,16 +56,17 @@ The configurations to be used in the CMSSW simulation are given in the subset co
 
 ``displayHistos.py`` script is called in the last stage ``Display`` of the pipeline. It takes several arguments relative to the reference and test releases validation. The aim is to compare the histograms from both validations.
 
-``/HGCTPGValidation/scripts/displayHistos.py  --subsetconfig ${CONFIG_SUBSET}``
+```
+/HGCTPGValidation/scripts/displayHistos.py  --subsetconfig ${CONFIG_SUBSET}
 
-``--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src``
+--refdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_REF}/src
 
-``--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src``
+--testdir ${REF_RELEASE}_HGCalTPGValidation_${LABEL_TEST}/src
 
-``--datadir ${DATA_DIR}  --prnumber $CHANGE_ID``
+--datadir ${DATA_DIR}  --prnumber $CHANGE_ID
 
-``--prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"``
-
+--prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
+```
 
 ### Standalone validation
 The validation can be run in standalone mode. The relevent script is:

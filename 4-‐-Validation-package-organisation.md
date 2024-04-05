@@ -17,7 +17,7 @@ The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists a
 
 ### Scripts/
 
-The package collects all the scripts necessary for running the validation by Jenkins and for the standalone validation. The different scripts will be described in more detail in the next section. We present here the general use of these scripts.
+``scripts/`` directory collects the scripts necessary for running the validation by Jenkins and for the standalone validation. We present here their general use, more detailed information will be given in the next section.
 
 - Get information from the PullRequest
 

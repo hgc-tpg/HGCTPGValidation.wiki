@@ -47,7 +47,7 @@ The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_
 
 ### Produce data
 
-The data are produced separatelly for reference and test releases (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.
+The data are produced in the stage ``Produce``of the pipeline. It is done separatelly for the reference and the test releases (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.
 
 ```
 /HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}

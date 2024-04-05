@@ -21,23 +21,21 @@ The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists a
 
 #### - Get information from the PullRequest
 
-```
-extractReleaseName.sh
+``extractReleaseName.sh`` => 
 
-getScramArch.sh
+``getScramArch.sh``
 
-get_cmsswRefBranch.py
+``get_cmsswRefBranch.py``
 
-get_remoteParam.py
-```
+``get_remoteParam.py``
 
 #### - Main scripts used in the pipeline
 
 ``installCMSSW.sh`` => install CMSSW workdir
 
-``produceData_multiconfiguration.py`` => run the validation
+``produceData_multiconfiguration.py`` => runs the validation
 
-``displayHistos.py`` => display results on a web page
+``displayHistos.py`` => displays results on a web page
 
 #### - Standalone validation
 

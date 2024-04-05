@@ -21,13 +21,16 @@ The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists a
 
 #### - Get information from the PullRequest
 
-``extractReleaseName.sh`` => 
+``extractReleaseName.sh`` => extract the CMSSW release version from the branch name
 
-``getScramArch.sh``
+``getScramArch.sh`` => extract the SCRAM_ARACH for a particular CMSSW release
 
-``get_cmsswRefBranch.py``
+``get_cmsswRefBranch.py`` => in the validation of validation gets CMSSW branch name from the configuration file[/HGCTPGValidation/config)
+/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
 
-``get_remoteParam.py``
+``get_remoteParam.py`` => in the validation of validation gets the base remote name from the configuration file[/HGCTPGValidation/config)
+/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
+
 
 #### - Main scripts used in the pipeline
 

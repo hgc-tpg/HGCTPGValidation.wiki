@@ -52,7 +52,16 @@ The data are produced separatelly for reference and test releases (``${LABEL_TES
 ```
 /HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}
 ```
-The produce process has two parts, the THGCal TPG simulation run in the CMSSW working directory previously created, and the validation that creates relevent histograms. The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.txt](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/data/HGCALTriggerPrimitivesHistos.txt).
+
+The produce process has two parts: 
+
+- the THGCal TPG simulation run in the CMSSW working directory previously created, 
+
+and
+
+- the validation that creates relevent histograms from the THGCal TPG simulation data. 
+
+The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.txt](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/data/HGCALTriggerPrimitivesHistos.txt).
 
 ### Displaying data
 

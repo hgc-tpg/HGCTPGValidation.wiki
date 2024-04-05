@@ -47,10 +47,12 @@ The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_
 
 ### Produce data
 
-The data are produced separatelly for reference and test releases (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.  The produce process has two parts, the THGCal TPG simulation in the CMSSW working directory previously created, and the validation that creates relevent hsitograms.
+The data are produced separatelly for reference and test releases (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.
+
 ```
 /HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}
 ```
+The produce process has two parts, the THGCal TPG simulation run in the CMSSW working directory previously created, and the validation that creates relevent histograms. The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.txt](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/data/HGCALTriggerPrimitivesHistos.txt).
 
 ### Displaying data
 

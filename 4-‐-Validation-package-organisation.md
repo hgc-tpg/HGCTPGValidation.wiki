@@ -14,12 +14,12 @@ The [/data](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/data) direct
 
 This directory has one subdirectory /display.
 
-* [/display](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/hgctpgvalidation/display) => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
+[/display](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/hgctpgvalidation/display) => collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
 
 
 ### Scripts/
 
-``scripts/`` directory collects the scripts necessary for running the validation by Jenkins and for the standalone validation. We present here their general use, more detailed information will be given in the next section.
+[/scripts](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts) directory collects the scripts necessary for running the validation by Jenkins and for the standalone validation. We present here their general use, more detailed information will be given in the next section.
 
 #### - Get information from the PullRequest
 

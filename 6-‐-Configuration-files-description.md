@@ -12,11 +12,8 @@ In the example bellow, we have two pairs of configurations, the first one uses t
 
 ```
 subsetName: default subset
-
 description: Default set of comparisons
-
 configuration:
-
     - ref: default
 
       test: default

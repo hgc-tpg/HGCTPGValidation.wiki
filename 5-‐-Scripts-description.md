@@ -65,7 +65,7 @@ The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.tx
 
 ### Displaying data
 
-``displayHistos.py`` script is called in the last stage ``Display`` of the pipeline. It takes several arguments relative to the reference and test releases validation. The aim is to compare the histograms from both validations.
+[displayHistos.py](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/displayHistos.py) script is called in the last stage ``Display`` of the pipeline. It takes several arguments relative to the reference and the test releases validation. The aim is to compare the histograms from both validations.
 
 ```
 /HGCTPGValidation/scripts/displayHistos.py  --subsetconfig ${CONFIG_SUBSET}

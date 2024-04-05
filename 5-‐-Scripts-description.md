@@ -47,14 +47,10 @@ The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_
 
 ### Produce data
 
-The script ``produceData_multiconfiguration.py`` runs the THGCAl TPG simulation in the CMSSW working directory previously created, then perform the validation.
+The data are produced separatelly for reference and test releases (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.  The produce process has two parts, the THGCal TPG simulation in the CMSSW working directory previously created, and the validation that creates relevent hsitograms.
 ```
-/HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET}
-
---label ${LABEL_TEST}
+/HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}
 ```
-
-The configurations to be used in the CMSSW simulation are given in the subset configuration file ``${CONFIG_SUBSET}``. 
 
 ### Displaying data
 

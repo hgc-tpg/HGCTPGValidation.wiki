@@ -8,7 +8,7 @@ and
 
 - ``Build Configuration``: gives information about the Jenkinsfile via the Remote Jenkinsfile Provider Plugin, this includes the name of the Jenkinsfile and the repository URL where it is stored.
 
-We created two main jobs, one for validating the HGCal TPG CMSSW code, another for validating the validation code. Each of these jobs has particular configuration we will present bellow.
+As mentioned in the [introductory part] (https://github.com/hgc-tpg/HGCTPGValidation/wiki/1-%E2%80%90-General-Information), we created two main jobs, one for validating the HGCal TPG CMSSW code, another for validating the validation code. Each of these jobs has particular configuration that we will present bellow.
 
 ## HGC TPG CMSSW Validation
 

@@ -43,7 +43,7 @@ The script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/ma
 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
 
-The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_RELEASE``, the remote name ``$REMOTE``, the change branch name ``$CHANGE_TARGET``, the target branch name ``$CHANGE_TARGET``and the label ``$LABEL``ref or test.
+The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_RELEASE``, the remote name ``$REMOTE``, the change branch name ``$CHANGE_TARGET``, the target branch name ``$CHANGE_TARGET``and the label ``$LABEL``(ref or test).
 
 ### Produce data
 

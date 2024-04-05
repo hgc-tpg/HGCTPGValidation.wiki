@@ -104,9 +104,11 @@ The script will be presented bellow in the "scripts description" section.
 ### Quality Checks
 Any pull request to CMSSW is reviewed against code quality checks applying the commands:
 
+```
 scram build code-checks
 
 scram build code-format
+```
 
 Several checks are run and changes are applied if it is needed. We check the git status. If some changes were applied, the job stops. The author of the PR should re-do the same checks and commit the changes. 
  

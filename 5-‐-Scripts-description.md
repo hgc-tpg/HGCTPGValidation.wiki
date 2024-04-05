@@ -19,7 +19,9 @@ After getting the name release, we use the following script to extract the ``$SC
 
 ``/HGCTPGValidation/scripts/getScramArch.sh $REF_RELEASE``
 
-The main idea is to use ``scram list`` command and ``grep`` to select the lines corresponding to the CMSSW release version we want to use
+The main idea is to use ``scram list`` command and ``grep`` to select the lines corresponding to the CMSSW release version we want to use and get its SCRAM_ARCH. 
+
+The main steps are described bellow:
 
 1. scram list -c display the result in a simple lines
 
@@ -33,7 +35,7 @@ Every line has the form
 
 4. Loop over all the lines in the file
 
-For more information, please check the script.
+For more information, please check the introductory part of the [script](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/getScramArch.sh).
 
 ### Install the CMSSW environment
 

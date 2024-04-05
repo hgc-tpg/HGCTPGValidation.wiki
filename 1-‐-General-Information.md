@@ -10,8 +10,8 @@ The validation of the validation code uses the same CMSSW release and the same r
 
 The CI workflow is the same for each type of job, it is described in the [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile).
 
-The validation gives the possibilities to run over multiple configuration subsets. Each subset includes a pair of configurations, for the test and for the reference releases. The files defining the subsets and the configurations are in the package HGCTPGValidation/config.
+The validation gives the possibilities to run over multiple configuration subsets. Each subset includes a pair of configurations, for the test and for the reference releases. The files defining the subsets and the configurations are in the directory [HGCTPGValidation/config/](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/config).
 
-The validation results are available at the URLs:
+The validation results are generated, they are displayed on a web page, available at the URLs:
 * Validation page of the L1Trigger/L1THGCal of CMSSW => https://validation.llrhgcal.in2p3.fr/prod/
 * Validation of the HGCTPGValidation code => https://validation.llrhgcal.in2p3.fr/valtest/ 

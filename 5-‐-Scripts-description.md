@@ -15,7 +15,7 @@ The script performs three main tasks:
 
 ### Get the SCRAM_ARCH 
 CMSSW is based on SCRAM configuration management tool which is available for a given architecture. SCRAM_ARCH is the variable that should be set in order to use the right architecture for our CMSSW release.
-After getting the name release, we use the following script to extract the ``$SCRAM_ARCH`` for the most recent gcc version (if there more than one arches)
+After getting the name release, we use the following script to extract the ``$SCRAM_ARCH`` for the most recent gcc version (if there are more than one arches)
 
 ``/HGCTPGValidation/scripts/getScramArch.sh $REF_RELEASE``
 

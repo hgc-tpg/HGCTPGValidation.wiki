@@ -1,6 +1,6 @@
 This section describes the validation package (https://github.com/hgc-tpg/HGCTPGValidation) organisation.
 
-There are four directories
+There are four directories:
 
 ### Config/
 
@@ -8,11 +8,13 @@ The [/config](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/config) di
 
 ### Data/
 
-The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists all the histogrames names that are displayed on the web pages.
+The [/data](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/data) directory contains the text file HGCALTriggerPrimitivesHistos.txt that lists all the histograms names that are displayed on the web pages.
 
 ### Hgctpgvalidation/
 
-* ``display/`` => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
+This directory has one subdirectory /display.
+
+* [/display](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/hgctpgvalidation/display) => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
 
 
 ### Scripts/

@@ -39,7 +39,7 @@ For more information, please check the introductory part of the [script](https:/
 
 ### Install the CMSSW environment
 
-The script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) is called in two stages of the pipeline, ``Build CMSSW Test release`` and ``Build CMSSW Ref release``. The aim is to install a working directory for the reference and the test CMSSW code. 
+The script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) is called in the stage ``Install`` of the pipeline. The aim is to install a working directory for the reference and the test CMSSW code. 
 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
 

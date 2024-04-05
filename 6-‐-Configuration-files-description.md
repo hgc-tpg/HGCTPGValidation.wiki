@@ -30,7 +30,7 @@ configuration:
       test: bcstc
 ```
 
-Each particular configuration is given also in a yaml file:
+Each particular configuration is given also in a yaml file. It includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The parameters are needed in the CMSSW THGCal TPG simulation. In the following example, we present the yaml file for the default configuration: 
 
 ```
 ---

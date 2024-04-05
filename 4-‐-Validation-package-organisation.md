@@ -12,7 +12,7 @@ The package contains the text file HGCALTriggerPrimitivesHistos.txt that lists a
 
 ### Hgctpgvalidation/
 
-* ``Display/`` => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
+* ``display/`` => the package collects the scripts for extracting some additional information from the validation, creating web pages and displaying the pictures.
 
 
 ### Scripts/

@@ -4,7 +4,7 @@ There are four directories
 
 ### Config/
 
-This package contains all the yaml configuration files for the standalone and the Jenkins multi configuration validation.
+The [/config](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/config) directory contains all the yaml configuration files for the standalone and the Jenkins multi configuration validation.
 
 ### Data/
 

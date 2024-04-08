@@ -34,4 +34,4 @@ The standalone validation uses the same [environment variables](https://github.c
 
 ``DATA_DIR``
 
-The validation code is installed by the user before running the standalone validation. The web page containing the validation histograms is created and saved in the working repository.
+The validation code is installed by the user before running the standalone validation. The web page containing the validation histograms is created and saved in the directory defined with DATA_DIR.

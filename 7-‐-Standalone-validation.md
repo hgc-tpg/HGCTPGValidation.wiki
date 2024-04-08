@@ -3,7 +3,7 @@
 The HGCal TPG validation can be run in standalone mode with the script
 ``/HGCTPGValidation/scripts/standalone_hgctpg_validation.sh``
 
-It is similar to the Jenkins pipeline and uses the same scripts and configuration files for the simulation.
+It is similar to the Jenkins pipeline and uses the same scripts and configuration files for the simulation.It allows to validate the changes in the CMSSW code or in the validation code.
 
 
 ## Specificity regarding the Jenkins validation
@@ -34,6 +34,4 @@ The standalone validation uses the same [environment variables](https://github.c
 
 ``DATA_DIR``
 
-The validation code is installed by the user before running the standalone validation, so one can validate the changes in the CMSSW code or in the validation code.
-
-The web page containing the validation histograms is created and saved in the working repository.
+The validation code is installed by the user before running the standalone validation. The web page containing the validation histograms is created and saved in the working repository.

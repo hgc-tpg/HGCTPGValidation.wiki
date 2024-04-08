@@ -6,7 +6,7 @@ The HGCAL TPG validation can be run over multiple sets of configurations defined
  
 Each subset configuration file contains a **subset name**, **detailed description** and a **list of pairs of configurations**, one for the reference release, another for the test release.
 
-In the example bellow, we have two pairs of configurations, the first one uses the ``default`` configuration for the reference and test releases, the second one, validation will compare validation results generated with ``bcstc`` configuration.
+In the subset configuration file presented bellow, we have two pairs of configurations, the first one uses the ``default`` configuration for the reference and test releases, the second one, validation will compare validation results generated with ``bcstc`` configuration.
 
 ---
 

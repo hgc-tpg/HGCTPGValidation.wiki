@@ -26,6 +26,7 @@
 
 - Display
 
+We will describe each of the stages.
 
 ## Set environment variables
 

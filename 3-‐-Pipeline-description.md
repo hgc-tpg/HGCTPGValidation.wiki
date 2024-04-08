@@ -50,7 +50,7 @@ WEBPAGES_VAL
 JOB_FLAG
 ```
 
-The values these variables get are defined in the Jenkins System configuration. To change these values, please connect to Jenkins as administrator, then go to Manage Jenkins->System.
+The values to these variables are assigned in the Jenkins System configuration. To change these values, please connect to Jenkins as administrator, then go to Manage Jenkins->System.
 
 For the jobs validating the validation, some variables are set depending on the PR.
 

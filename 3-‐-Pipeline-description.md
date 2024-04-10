@@ -106,23 +106,17 @@ If some issues are identified by these checks, they must be fixed. The validatio
  
 
 ### Produce 
-Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test release" over all the configuration sets given with the argument "--subsetconfig ${CONFIG_SUBSET}":
+
+Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test release" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 
 
-It is important to notice that at every new stage, a new environment is created. It doesn’t inherit the environment variables created previously. 
-That’s why we should again extract the ``REF_RELEASE`` with 
-
-``./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)``
-
-
 ## Build CMSSW Ref release
 
-In this stage, the code build and tests are done in the reference target branch from https://github.com/hgc-tpg/cmssw.git.
-The stages “Install” and “Produce” as in the stage 'Build CMSSW Test release' are run.
+In this stage, the validation is done for the reference target branch. The stages ``Install`` and ``Produce`` are run as in the stage ``Build CMSSW Test release``.
 
-The “Quality Checks” is not relevant for the reference code study, so these checks are not added in this stage.
+The ``Quality Checks`` is not relevant for the reference code study, so these checks are not added in this stage.
 
 
 ## Display

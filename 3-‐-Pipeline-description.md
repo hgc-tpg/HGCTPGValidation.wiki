@@ -56,6 +56,8 @@ For the job validating the validation, some variables as ``BRANCH_HGCTPGVAL``, `
 
 ## Initialize
 
+The `Ìnitialize`` stage perform three main tasks: ``Clean the working environment``, ``Install automatic validation package HGCTPGValidation``and ``Set CMSSW environment variables``.
+
 ### Clean the working environment
 The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build. 
 

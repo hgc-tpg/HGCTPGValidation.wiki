@@ -94,7 +94,7 @@ The purpose of this stage is to install CMSSW work directory and compile the cod
 
 
 ### Quality Checks
-Any pull request to CMSSW is reviewed against code quality checks applying the commands:
+Any pull request to CMSSW is reviewed against code quality checks. We do this by applying the commands:
 
 ```
 scram build code-checks
@@ -102,7 +102,7 @@ scram build code-checks
 scram build code-format
 ```
 
-Several checks are run and changes are applied if it is needed. We check the git status. If some changes were applied, the job stops. The author of the PR should re-do the same checks and commit the changes. 
+If some issues are identified by these checks, they must be fixed. The validation is stoped at this level. The author of the PR should apply the needed changes and commit them.
  
 
 ### Produce 
@@ -111,8 +111,8 @@ Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 
 
-It is important to notice that at every new stage a new environment is created. It doesn’t inherit the environment variables created previously. 
-That’s why we should again extract the REF_RELEASE with 
+It is important to notice that at every new stage, a new environment is created. It doesn’t inherit the environment variables created previously. 
+That’s why we should again extract the ``REF_RELEASE`` with 
 
 ``./HGCTPGValidation/scripts/extractReleaseName.sh from the branch target ($CHANGE_TARGET)``
 

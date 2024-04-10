@@ -70,7 +70,7 @@ The next sequence is very important for the validation process as we install the
 
 In this stage we set CMSSW environment variables depending on the job: CMSSW validation or Validation of the validation. 
 
-For the both types of jobs we have a set of variables, different scripts are used to get the right value for each of them:
+For the both types of jobs we have a set of variables, different scripts are used to get the right value for each of them. The scripts are in the directory [HGCTPGValidation/scripts](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts), they will be described in the section ["5 ‐ Scripts description"](https://github.com/hgc-tpg/HGCTPGValidation/wiki/5-%E2%80%90-Scripts-description).
 
 | CMSSW validation | Validation of the validation | Scripts giving the value to assign to the variable |
 | :--------------- | :--------------------------- | :--------------------------------------------------|

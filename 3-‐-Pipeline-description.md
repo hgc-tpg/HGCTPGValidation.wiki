@@ -90,7 +90,8 @@ The stage has 3 parts:
 ### Install
 The purpose of this stage is to install CMSSW work directory and compile the code. This is done by the script [``installCMSSW.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh).
 
-``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_BRANCH $CHANGE_TARGET $LABEL``
+``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $BASE_REMOTE $CHANGE_BRANCH $CHANGE_TARGET ${LABEL_TEST}``
+
 
 ### Quality Checks
 Any pull request to CMSSW is reviewed against code quality checks applying the commands:

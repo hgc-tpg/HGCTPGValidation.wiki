@@ -73,7 +73,7 @@ In this stage we set CMSSW environment variables depending on the job: CMSSW val
 For the both types of jobs we have a set of variables, different scripts are used to get the right value for each of them:
 
 | CMSSW validation | Validation of the validation | Scripts giving the value to assign to the variable |
-| :--------------- | ---------------------------- | --------------------------------------------------:|
+| :--------------- | :--------------------------- | :--------------------------------------------------|
 |   REF_RELEASE    | REF_RELEASE                  | extractReleaseName.sh                              |
 |   SCRAM_ARCH     | SCRAM_ARCH                   | getScramArch.sh                                    |
 |   REMOTE         | REMOTE                       |                                                    |

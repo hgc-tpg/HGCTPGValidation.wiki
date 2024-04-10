@@ -106,7 +106,7 @@ Several checks are run and changes are applied if it is needed. We check the git
  
 
 ### Produce 
-Once the stage "Quality checks" is done successfully, the “Produce” stage is run for the "test release" over all the configuration sets given with the argument "--subsetconfig ${CONFIG_SUBSET}":
+Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test release" over all the configuration sets given with the argument "--subsetconfig ${CONFIG_SUBSET}":
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 

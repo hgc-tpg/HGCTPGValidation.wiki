@@ -88,23 +88,9 @@ During this stage we install, compile and run the code from the Pull Request. If
 The stage has 3 parts:
 
 ### Install
-The purpose of this stage is to install CMSSW work directory and compile the code.
-There are the following steps:
-- Extract the release name from the target branch using the script ``HGCTPGValidation/scripts/extractReleaseName.sh``
-The target branch name is given by the Jenkins variable ``$CHANGE_TARGET``
+The purpose of this stage is to install CMSSW work directory and compile the code. This is done by the script [``installCMSSW.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh).
 
--  Extract the SCRAM_ARCH from the reference release name. This is done by the script
-``/HGCTPGValidation/scripts/getScramArch.sh``
-
-- Get the remote name
-
-The PR can be done from a fork (Jenkins variable ``$CHANGE_FORK``) or from the origine, which is hgc-tpg.
-In the case the PR is done from the origin, the ``$CHANGE_FORK=“ “``.
-
-- Install the CMSSW working environment and compile : this is done by the script
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_BRANCH $CHANGE_TARGET $LABEL``
-
-The script will be presented bellow in the "scripts description" section.
 
 ### Quality Checks
 Any pull request to CMSSW is reviewed against code quality checks applying the commands:

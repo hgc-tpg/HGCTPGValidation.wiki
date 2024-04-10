@@ -83,7 +83,7 @@ For the both types of jobs we have a set of variables, different scripts are use
 
 ## Build CMSSW Test release
 
-During this stage we install, compile and run the code from the PR. If there are any problems, the job stops. 
+During this stage we install, compile and run the code from the Pull Request. If there are any problems, the job stops. 
 
 The stage has 3 parts:
 

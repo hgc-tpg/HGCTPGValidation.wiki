@@ -59,24 +59,26 @@ For the job validating the validation, some variables as ``BRANCH_HGCTPGVAL``, `
 The ``Initialize`` stage performs three main tasks: ``Clean the working environment``, ``Install automatic validation package HGCTPGValidation``and ``Set CMSSW environment variables``.
 
 ### Clean the working environment
+
 The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build. 
 
 ### Install automatic validation package HGCTPGValidation
+
 The next sequence is very important for the validation process as we install the validation code from the branch main in the repository ``https://github.com/hgc-tpg/HGCTPGValidation`` for the job validating the CMSSW code, and from the changed branch in the related repository for the job validating the validation.
 
 ### Set CMSSW environment variables
-In this stage we set CMSSW environment variables depending of the job: CMSSW validation or Validation of the validation. 
 
-For the both types of jobs we have a set of variables:
+In this stage we set CMSSW environment variables depending on the job: CMSSW validation or Validation of the validation. 
 
+For the both types of jobs we have a set of variables, different scripts are used to get the right value for each of them:
 
-| CMSSW validation | Validation of the validation |
-| :-------------- | ---------------------------: |
-|   REF_RELEASE    | REF_RELEASE                  |
-|   SCRAM_ARCH     | SCRAM_ARCH                   |
-|   REMOTE         | REMOTE                       |
-|                  | BASE_REMOTE                  |
-|                  | REF_BRANCH                   |
+| CMSSW validation | Validation of the validation | Scripts giving the value to assign to the variable |
+| :--------------- | ---------------------------- | --------------------------------------------------:|
+|   REF_RELEASE    | REF_RELEASE                  | extractReleaseName.sh                              |
+|   SCRAM_ARCH     | SCRAM_ARCH                   | getScramArch.sh                                    |
+|   REMOTE         | REMOTE                       |                                                    |
+|                  | BASE_REMOTE                  | get_remoteParam.py                                 |
+|                  | REF_BRANCH                   | get_cmsswRefBranch.py                              |
 
 
 ## Build CMSSW Test release

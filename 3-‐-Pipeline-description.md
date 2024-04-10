@@ -121,11 +121,11 @@ The ``Quality Checks`` is not relevant for the reference code study, so these ch
 
 ## Display
 
-This stage is performed only if the two previous stages, 'Build CMSSW Test release' and 'Build CMSSW Ref release', finished successfully.
+This stage is performed only if the two previous stages, ``Build CMSSW Test release`` and ``Build CMSSW Ref release``, finished successfully.
 
-In this stage, the data generated during the previous stages are used to create histograms and to display them on a webpage. 
+The data generated are used to create histograms and to display them on a webpage. All the histograms are defined in the file ``HGCTPGValidation/data/HGCALTriggerPrimitivesHistos.txt``.
 
-This is performed by the script /HGCTPGValidation/scripts/displayHistos.py that takes the following arguments:
+This is done by the script ``/HGCTPGValidation/scripts/displayHistos.py``. It takes the following arguments:
 
 ``--subsetconfig ${CONFIG_SUBSET}`` is the name of the configuration set
 
@@ -137,7 +137,7 @@ This is performed by the script /HGCTPGValidation/scripts/displayHistos.py that 
 
 ``--prnumber $CHANGE_ID --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"`` are the PR number and title are given with the two last arguments, they will be displayed on the web page.
 
-All the histograms are defined in the file HGCTPGValidation/data/HGCALTriggerPrimitivesHistos.txt. During the validation process we extract some addition information: CMSSW modules usage of time and memory.  
+During the validation process we extract some additional information: CMSSW modules usage of time and memory.  
 
 
 

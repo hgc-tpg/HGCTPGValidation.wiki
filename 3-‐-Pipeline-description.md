@@ -32,7 +32,8 @@ We will describe each of the stages.
 
 ## Set environment variables
 
-This stage sets all the global environment variables:
+Je change en “During the configuration of Jenkins jobs, we define in the system management some specific for each job, global variables. 
+This stage assign these specific global variables to the following generic environment variables:
 
 ```
 EMAIL_TO
@@ -52,7 +53,6 @@ WEBPAGES_VAL
 JOB_FLAG
 ```
 
-The values to these variables are assigned in the "Jenkins System configuration".
 
 For the job validating the validation, some variables as ``BRANCH_HGCTPGVAL``, ``CHANGE_TARGET_HGCTPGVAL``, ``REMOTE_HGCTPGVAL``, are set depending on the PR. 
 

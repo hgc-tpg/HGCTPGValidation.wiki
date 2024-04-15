@@ -55,11 +55,11 @@ The data are produced in the stage ``Produce``of the pipeline. It is done separa
 
 The produce process has two parts: 
 
-- the THGCal TPG simulation run in the CMSSW working directory previously created, 
+- the HGCal TPG simulation run in the CMSSW working directory previously created, 
 
 and
 
-- the validation that creates relevent histograms from the THGCal TPG simulation data. 
+- the validation that creates relevent histograms from the HGCal TPG simulation data. 
 
 The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.txt](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/data/HGCALTriggerPrimitivesHistos.txt).
 

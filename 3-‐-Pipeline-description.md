@@ -50,7 +50,7 @@ WEBPAGES_VAL
 JOB_FLAG
 ```
 
-The values to these variables are assigned in the "Jenkins System configuration". To change them, please connect to Jenkins as administrator, then go to "Manage Jenkins->System".
+The values to these variables are assigned in the "Jenkins System configuration".
 
 For the job validating the validation, some variables as ``BRANCH_HGCTPGVAL``, ``CHANGE_TARGET_HGCTPGVAL``, ``REMOTE_HGCTPGVAL``, are set depending on the PR. 
 

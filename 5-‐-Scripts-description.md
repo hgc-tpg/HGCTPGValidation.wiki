@@ -43,11 +43,11 @@ The script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/ma
 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
 
-The script takes as arguments the ``$SCRAM_ARCH``, the reference release ``$REF_RELEASE``, the remote name ``$REMOTE``, the change branch name ``$CHANGE_TARGET``, the target branch name ``$CHANGE_TARGET``and the label ``$LABEL``(ref or test).
+The script takes as arguments the ``$SCRAM_ARCH``, the release ``$REF_RELEASE`` of the reference branch, the remote name ``$REMOTE``, the change branch name ``$CHANGE_TARGET``, the target branch name ``$CHANGE_TARGET``and the label ``$LABEL``(ref or test).
 
 ### Produce data
 
-The data are produced in the stage ``Produce``of the pipeline. It is done separatelly for the reference and the test releases (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.
+The data are produced in the stage ``Produce``of the pipeline. It is done separately for the reference and the test branches (``${LABEL_TEST}``) for a given configuration sets (``${CONFIG_SUBSET}``) by running the script ``produceData_multiconfiguration.py``.
 
 ```
 /HGCTPGValidation/scripts/produceData_multiconfiguration.py  --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}
@@ -65,7 +65,7 @@ The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.tx
 
 ### Displaying data
 
-[displayHistos.py](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/displayHistos.py) script is called in the last stage ``Display`` of the pipeline. It takes several arguments relative to the reference and the test releases validation. The aim is to compare the histograms from both validations.
+[displayHistos.py](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/displayHistos.py) script is called in the last stage ``Display`` of the pipeline. It takes several arguments relative to the reference and the test branches validation. The aim is to compare the histograms from both validations.
 
 ```
 /HGCTPGValidation/scripts/displayHistos.py  --subsetconfig ${CONFIG_SUBSET}

@@ -27,9 +27,9 @@ This directory has one subdirectory /display.
 
 ``getScramArch.sh`` => extract the SCRAM_ARCH for a particular CMSSW release
 
-``get_cmsswRefBranch.py`` => in the validation of validation gets CMSSW branch name from the configuration file [/HGCTPGValidation/config) /job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
+``get_cmsswRefBranch.py`` => in the validation of validation gets CMSSW branch name from the configuration file [/HGCTPGValidation/config/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
 
-``get_remoteParam.py`` => in the validation of validation gets the base remote name from the configuration file [/HGCTPGValidation/config) /job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
+``get_remoteParam.py`` => in the validation of validation gets the base remote name from the configuration file [/HGCTPGValidation/config/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
 
 
 #### - Main scripts used in the pipeline

@@ -5,7 +5,7 @@ The script [extractReleaseName.sh](https://github.com/hgc-tpg/HGCTPGValidation/b
 
 ``/HGCTPGValidation/scripts/extractReleaseName.sh $CHANGE_TARGET``
 
-The target branch name in hgc-tpg/cmssw.git always has the form ``hgc-tpg-devel-CMSSW_X_Y``
+The target branch name in hgc-tpg/cmssw.git always has the form ``*-CMSSW_*``
 
 The script performs three main tasks:
 

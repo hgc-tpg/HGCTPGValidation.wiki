@@ -34,7 +34,7 @@ We will describe each of the stages.
 
 During the configuration of Jenkins jobs, we define in the system management some specific for each job, global variables.
 
-Depending on the job, we assign these specific global variables to the following generic environment variables:
+Depending on the job, we assign some of these specific global variables to the following generic environment variables:
 
 ```
 EMAIL_TO

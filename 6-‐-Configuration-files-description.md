@@ -6,7 +6,7 @@ The HGCAL TPG validation can be run over multiple sets of configurations defined
  
 Each subset configuration file contains a **subset name**, **detailed description** and a **list of pairs of configurations**, one for the reference release, another for the test release.
 
-In the subset configuration file presented bellow, we have two pairs of configurations, the first one uses the ``default`` configuration for the reference and test releases, the second one, validation will compare validation results generated with ``bcstc`` configuration.
+In the subset configuration file presented below, we have two pairs of configurations, the first one uses the ``default`` configuration for the reference and test releases, the second one, validation will compare validation results generated with ``bcstc`` configuration.
 
 ---
 
@@ -20,7 +20,7 @@ configuration:
       test: bcstc
 ```
 
-Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed as input to cmsDriver tool in the [CMSSW HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for some display purposes. In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml): 
+Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed as input to CMSSW tool cmsDriver in the [HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for some display purposes. In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml): 
 
 ```
 ---

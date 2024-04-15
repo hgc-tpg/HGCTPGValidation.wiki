@@ -25,7 +25,7 @@ This directory has one subdirectory /display.
 
 ``extractReleaseName.sh`` => extract the CMSSW release version from the branch name
 
-``getScramArch.sh`` => extract the SCRAM_ARACH for a particular CMSSW release
+``getScramArch.sh`` => extract the SCRAM_ARCH for a particular CMSSW release
 
 ``get_cmsswRefBranch.py`` => in the validation of validation gets CMSSW branch name from the configuration file[/HGCTPGValidation/config)
 /job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)

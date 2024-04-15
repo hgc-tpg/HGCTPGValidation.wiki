@@ -12,7 +12,7 @@ The pipeline is organised in 5 mains stages each of them divided in sub-stages:
 
   - Set CMSSW environment variables
 
-- Build CMSSW Test release
+- Build CMSSW Test branch
 
   - Install
  
@@ -20,7 +20,7 @@ The pipeline is organised in 5 mains stages each of them divided in sub-stages:
 
   - Produce
 
-- Build CMSSW Ref release
+- Build CMSSW Ref branch
 
   - Install
 
@@ -84,7 +84,7 @@ For the both types of jobs we have a set of variables, different scripts are use
 |                  | REF_BRANCH                   | get_cmsswRefBranch.py                              |
 
 
-## Build CMSSW Test release
+## Build CMSSW Test branch
 
 During this stage we install, compile and run the code from the Pull Request. If there are any problems, the job stops. 
 
@@ -110,21 +110,21 @@ If some issues are identified by these checks, they must be fixed. The validatio
 
 ### Produce 
 
-Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test release" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
+Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test branch" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 
 
-## Build CMSSW Ref release
+## Build CMSSW Ref branch
 
-In this stage, the validation is done for the reference target branch. The stages ``Install`` and ``Produce`` are run as in the stage ``Build CMSSW Test release``.
+In this stage, the validation is done for the reference target branch. The stages ``Install`` and ``Produce`` are run as in the stage ``Build CMSSW Test branch``.
 
 The ``Quality Checks`` is not relevant for the reference code study, so these checks are not added in this stage.
 
 
 ## Display
 
-This stage is performed only if the two previous stages, ``Build CMSSW Test release`` and ``Build CMSSW Ref release``, finished successfully.
+This stage is performed only if the two previous stages, ``Build CMSSW Test branch`` and ``Build CMSSW Ref branch``, finished successfully.
 
 The data generated are used to create histograms and to display them on a webpage. All the histograms are defined in the file ``HGCTPGValidation/data/HGCALTriggerPrimitivesHistos.txt``.
 

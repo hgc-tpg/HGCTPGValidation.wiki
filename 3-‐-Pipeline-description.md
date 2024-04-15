@@ -1,4 +1,5 @@
-[The pipeline](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile) is organised in 5 mains stages each of them divided in sub-stages:
+This part covers a general overview of continuous delivery pipeline implemented in [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile). 
+The pipeline is organised in 5 mains stages each of them divided in sub-stages:
 
 - Set environment variables
 

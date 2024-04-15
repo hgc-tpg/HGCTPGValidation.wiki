@@ -32,7 +32,8 @@ We will describe each of the stages.
 
 ## Set environment variables
 
-Je change en “During the configuration of Jenkins jobs, we define in the system management some specific for each job, global variables. 
+During the configuration of Jenkins jobs, we define in the system management some specific for each job, global variables.
+
 This stage assign these specific global variables to the following generic environment variables:
 
 ```

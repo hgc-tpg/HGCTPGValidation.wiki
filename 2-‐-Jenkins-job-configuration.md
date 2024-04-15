@@ -20,7 +20,7 @@ The main script launched by Jenkins is the Jenkinsfile, placed in the ``master``
 
 A second  multibranch pipeline job, “HGC TPG Validation Validation”, was created. It triggers on PRs from origin in https://github.com/hgc-tpg/HGCTPGValidation.git.
 
-In this job, the Jenkinsfile that is used is the one placed at the changed branch.
+In this job, the Jenkinsfile that is used is the one placed in the changed branch.
 
 
 

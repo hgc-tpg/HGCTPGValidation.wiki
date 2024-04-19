@@ -67,7 +67,7 @@ The purpose of this “clean environment” stage is to remove the directory con
 
 ### Install automatic validation package HGCTPGValidation
 
-The next sequence is very important for the validation process as we install the validation code from the branch main in the repository ``https://github.com/hgc-tpg/HGCTPGValidation`` for the job validating the CMSSW code, and from the changed branch in "hgc-tpg" repository for the job validating the validation.
+The next sequence is very important for the validation process as we install the validation code from the branch `master` in the repository ``https://github.com/hgc-tpg/HGCTPGValidation`` for the job validating the CMSSW code, and from the changed branch in "hgc-tpg" repository for the job validating the validation.
 
 ### Set CMSSW environment variables
 

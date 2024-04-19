@@ -69,7 +69,7 @@ The purpose of this “clean environment” stage is to remove the directory con
 
 The next sequence is very important for the validation process as we install the validation code. 
 
-⁃ For the job validating the CMSSW code, the validation code is in the branch “main” in the [repository](https://github.com/hgc-tpg/HGCTPGValidation) https://github.com/hgc-tpg/HGCTPGValidation 
+⁃ For the job validating the CMSSW code, the validation code is in the branch “master” in the [repository](https://github.com/hgc-tpg/HGCTPGValidation) https://github.com/hgc-tpg/HGCTPGValidation 
 
 ⁃ For the job validating the validation, the validation code is in the changed branch in "hgc-tpg" repository 
 

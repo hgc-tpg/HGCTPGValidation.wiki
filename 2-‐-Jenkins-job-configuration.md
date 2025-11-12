@@ -12,7 +12,7 @@ As mentioned in the [introductory part](https://github.com/hgc-tpg/HGCTPGValidat
 
 ## HGC TPG CMSSW Validation
 
-We created a multibranch pipeline job “HGC TPG CMSSW Validation” that triggers on PRs from origin and from forks in https://github.com/hgc-tpg/cmssw. This repository is scanned every minute.
+We created a multibranch pipeline job “HGC TPG CMSSW Validation” that triggers on PRs from origin and from forks in https://github.com/hgc-tpg/cmssw. When an event happens in this repository, Jenkins is informed and the job is triggered.
 
 The main script launched by Jenkins is the Jenkinsfile, placed in the ``master`` branch of https://github.com/hgc-tpg/HGCTPGValidation.git repository.
 

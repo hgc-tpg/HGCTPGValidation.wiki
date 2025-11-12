@@ -1,32 +1,34 @@
-This part covers a general overview of continuous delivery pipeline implemented in [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile).
+This part covers a general overview of the continuous delivery pipeline implemented in [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile).
 
-The pipeline is organised in 5 mains stages each of them divided in sub-stages:
+The pipeline is organised into 5 main stages, each of them divided in sub-stages:
 
 - Set environment variables
 
 - Initialize
 
-  - Clean the working environment
+  - Install automatic validation package HGCTPGValidation  
 
-  - Install automatic validation package HGCTPGValidation
+  - Clean the working environment
 
   - Set CMSSW environment variables
 
-- Build CMSSW Test branch
+  - Update the configuration
 
-  - Install
- 
-  - Quality Checks
+- Install CMSSW Test release
 
-  - Produce
+- Quality Checks
 
-- Build CMSSW Ref branch
+- Compare with CMSSW Ref Release
 
-  - Install
+  - Install Ref Release
 
-  - Produce
+  - Produce Ref
+
+  - Produce Test
 
 - Display
+
+- Geom Check
 
 We will describe each of the stages.
 

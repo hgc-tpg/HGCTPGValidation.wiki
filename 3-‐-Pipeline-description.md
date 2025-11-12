@@ -1,4 +1,4 @@
-This part covers a general overview of the continuous delivery pipeline implemented in [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile).
+This part presents a general overview of the continuous delivery pipeline implemented in [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile).
 
 The pipeline is organised into 5 main stages, each of them divided in sub-stages:
 
@@ -63,10 +63,6 @@ For the job validating the validation, some variables as ``BRANCH_HGCTPGVAL``, `
 
 The ``Initialize`` stage performs three main tasks: ``Clean the working environment``, ``Install automatic validation package HGCTPGValidation``and ``Set CMSSW environment variables``.
 
-### Clean the working environment
-
-The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build. 
-
 ### Install automatic validation package HGCTPGValidation
 
 The next sequence is very important for the validation process as we install the validation code. 
@@ -74,6 +70,10 @@ The next sequence is very important for the validation process as we install the
 ⁃ For the job validating the CMSSW code, the validation code is in the branch `master` in the [repository](https://github.com/hgc-tpg/HGCTPGValidation) https://github.com/hgc-tpg/HGCTPGValidation 
 
 ⁃ For the job validating the validation, the validation code is in the changed branch in "hgc-tpg" repository 
+
+### Clean the working environment
+
+The purpose of this “clean environment” stage is to remove the directory containing the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build. 
 
 ### Set CMSSW environment variables
 
@@ -89,20 +89,15 @@ For the both types of jobs we have a set of variables, different scripts are use
 |                  | BASE_REMOTE                  | get_remoteParam.py                                 |
 |                  | REF_BRANCH                   | get_cmsswRefBranch.py                              |
 
+### Update the configuration
 
-## Build CMSSW Test branch
-
-During this stage we install, compile and run the code from the Pull Request. If there are any problems, the job stops. 
-
-The stage has 3 parts:
-
-### Install
+## Install CMSSW Test release
 The purpose of this stage is to install CMSSW work directory and compile the code. This is done by the script [``installCMSSW.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh).
 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $BASE_REMOTE $CHANGE_BRANCH $CHANGE_TARGET ${LABEL_TEST}``
 
 
-### Quality Checks
+## Quality Checks
 Any pull request to CMSSW is reviewed against code quality checks. We do this by applying the commands:
 
 ```
@@ -112,21 +107,22 @@ scram build code-format
 ```
 
 If some issues are identified by these checks, they must be fixed. The validation is stoped at this level. The author of the PR should apply the needed changes and commit them.
- 
 
-### Produce 
-
-Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test branch" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
-
-``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
-
-
-## Build CMSSW Ref branch
+## Compare with CMSSW Ref Release
 
 In this stage, the validation is done for the reference target branch. The stages ``Install`` and ``Produce`` are run as in the stage ``Build CMSSW Test branch``.
 
 The ``Quality Checks`` is not relevant for the reference code study, so these checks are not added in this stage.
 
+###  Install Ref Release
+
+### Produce Ref
+
+Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test branch" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
+
+``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
+
+### Produce Test
 
 ## Display
 
@@ -148,7 +144,7 @@ This is done by the script ``/HGCTPGValidation/scripts/displayHistos.py``. It ta
 
 During the validation process we extract some additional information: CMSSW modules usage of time and memory.  
 
-
+## Geom Check
 
 ## Post actions
 

@@ -61,7 +61,7 @@ For the job validating the validation, some variables as ``BRANCH_HGCTPGVAL``, `
 
 ## Initialize
 
-The ``Initialize`` stage performs three main tasks: ``Clean the working environment``, ``Install automatic validation package HGCTPGValidation``and ``Set CMSSW environment variables``.
+The ``Initialize`` stage performs three main tasks: ``Install automatic validation package HGCTPGValidation``, ``Clean the working environment``, ``Set CMSSW environment variables`` and ``Update the configuration``.
 
 ### Install automatic validation package HGCTPGValidation
 

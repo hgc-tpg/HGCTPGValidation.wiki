@@ -94,13 +94,13 @@ For the both types of jobs we have a set of variables, different scripts are use
 This stage is performed only if the job was triggered by a PR comment that contains the keywords “Jenkins” and “test”. The PR comment is analysed, the configurations and the new subset are written in separate yaml files. 
 
 ## Install CMSSW Test release
-The purpose of this stage is to install CMSSW work directory and compile the code. This is done by the script [``installCMSSW.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh).
+The purpose of this stage is to install CMSSW work directory and compile the code for the Test release. This is done by the script [``installCMSSW.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) using the appropriate parameters.
 
 ``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $BASE_REMOTE $CHANGE_BRANCH $CHANGE_TARGET ${LABEL_TEST}``
 
 
 ## Quality Checks
-Any pull request to CMSSW is reviewed against code quality checks. We do this by applying the commands:
+Any pull request to CMSSW Test release is reviewed against code quality checks. We do this by applying the commands:
 
 ```
 scram build code-checks

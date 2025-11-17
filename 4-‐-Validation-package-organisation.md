@@ -23,13 +23,21 @@ This directory has one subdirectory /display.
 
 #### - Get information from the PullRequest
 
-``extractReleaseName.sh`` => extract the CMSSW release version from the branch name
+``extractReleaseName.sh`` => extracts the CMSSW release version from the branch name
 
-``getScramArch.sh`` => extract the SCRAM_ARCH for a particular CMSSW release
+``getScramArch.sh`` => extracts the SCRAM_ARCH for a particular CMSSW release
 
 ``get_cmsswRefBranch.py`` => in the validation of validation gets CMSSW branch name from the configuration file [/HGCTPGValidation/config/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
 
 ``get_remoteParam.py`` => in the validation of validation gets the base remote name from the configuration file [/HGCTPGValidation/config/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
+
+#### - Jenkins vs GitHub communication
+
+``read_GitHubcomment.py`` => This script takes the comment from GitHub and split it into two yaml files. It is used in the stage ``Update the configuration``
+[[HGCTPGValidation/scripts/read_GitHubcomment.py](https://github.com/hgc-tpg/HGCTPGValidation/tree/master)/[scripts](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts)
+/read_GitHubcomment.py)
+
+Usage: ``python ../HGCTPGValidation/scripts/read_GitHubcomment.py --fileGitHub comment.tmp --fileSubset default_multi_subset.yaml``
 
 
 #### - Main scripts used in the pipeline

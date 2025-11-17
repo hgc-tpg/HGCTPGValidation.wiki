@@ -41,7 +41,9 @@ For more information, please check the introductory part of the [script](https:/
 
 The script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) is called in the stage ``Install`` of the pipeline. The aim is to install a working directory for the reference and the test CMSSW code. 
 
-``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $CHANGE_TARGET $CHANGE_TARGET $LABEL``
+``./HGCTPGValidation/scripts/installCMSSW_global.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $BASE_REMOTE $CHANGE_BRANCH $CHANGE_TARGET ${LABEL_TEST}``
+
+``./HGCTPGValidation/scripts/installCMSSW_global.sh $SCRAM_ARCH $REF_RELEASE $BASE_REMOTE $BASE_REMOTE $CHANGE_TARGET $CHANGE_TARGET ${LABEL_REF}``
 
 The script takes as arguments the ``$SCRAM_ARCH``, the release ``$REF_RELEASE`` extracted from the reference branch, the remote name ``$REMOTE``, the change branch name ``$CHANGE_TARGET``, the target branch name ``$CHANGE_TARGET``and the label ``$LABEL``(ref or test).
 

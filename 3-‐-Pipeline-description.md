@@ -112,23 +112,29 @@ If some issues are identified by these checks, they must be fixed. The validatio
 
 ## Compare with CMSSW Ref Release
 
-In this stage, the validation is done for the reference target branch. The stages ``Install`` and ``Produce`` are run as in the stage ``Build CMSSW Test branch``.
-
-The ``Quality Checks`` is not relevant for the reference code study, so these checks are not added in this stage.
+In the stage we install CMSSW work directory, compile the code and produce data for the Reference release.  The data are produce also for the Test release in already created CMSSW directory. 
 
 ###  Install Ref Release
 
+The purpose of this stage is to install CMSSW work directory and compile the code for the reference (ref) release. This is done by the script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) using the appropriate parameters.
+
+``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_REF}``
+
 ### Produce Ref
 
-Once the stage ``Quality checks`` is done successfully, the ``Produce`` stage is run for the "test branch" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
+The Produce stage is run for the “reference (ref) branch" over all the configuration sets given with the argument ``--subsetconfig ${CONFIG_SUBSET}``:
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 
 ### Produce Test
 
+The Produce stage is run for the “test branch" over all the configuration sets given with the argument --subsetconfig ${CONFIG_SUBSET}:
+
+``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
+
 ## Display
 
-This stage is performed only if the two previous stages, ``Build CMSSW Test branch`` and ``Build CMSSW Ref branch``, finished successfully.
+This stage is performed only if the two previous stages, Produce Ref and Produce Test, finished successfully.
 
 The data generated are used to create histograms and to display them on a webpage. All the histograms are defined in the file ``HGCTPGValidation/data/HGCALTriggerPrimitivesHistos.txt``.
 
@@ -147,6 +153,11 @@ This is done by the script ``/HGCTPGValidation/scripts/displayHistos.py``. It ta
 During the validation process we extract some additional information: CMSSW modules usage of time and memory.  
 
 ## Geom Check
+
+In this stage the script we run the CMSSW script testHGCalL1TGeometryV16_cfg.py via the bash script geom_check.sh:
+./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}
+
+A root file test_triggergeom.root is created. 
 
 ## Post actions
 

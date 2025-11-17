@@ -39,6 +39,10 @@ Launched in the stage ``Clean the working environment``.
 
 Usage: ``./HGCTPGValidation/scripts/clean_environment.sh ${DATA_DIR} PR$CHANGE_ID``
 
+``set_CMSSW_env_variables.groovy`` => Sets the CMSSW environment variables depending of the type of validation, validation of the CMSSW code or validation of the validation code.
+
+Run in the stage ``Set CMSSW environment variables``.
+
 #### - Jenkins vs GitHub communication
 
 ``read_GitHubcomment.py`` => This script takes the comment from GitHub and split it into two yaml files. It is used in the stage ``Update the configuration``

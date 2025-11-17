@@ -78,6 +78,14 @@ It is launched in the stahe ``Geom check``.
 
 Usage: ``./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}``
 
+``quality_checks.sh`` =>  The quality checks are part of [the workflow for pull requests to CMSSW](https://cms-sw.github.io/PRWorkflow.html). We integrated them as a part of our validation process. 
+
+Used in the stage ``Quality checks stage``.
+
+Usage: ``./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}``
+
+./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}
+
 
 #### - Standalone validation
 

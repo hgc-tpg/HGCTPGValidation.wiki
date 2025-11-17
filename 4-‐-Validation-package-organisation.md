@@ -39,6 +39,18 @@ This directory has one subdirectory /display.
 
 Usage: ``python ../HGCTPGValidation/scripts/read_GitHubcomment.py --fileGitHub comment.tmp --fileSubset default_multi_subset.yaml``
 
+``write_toGitHub.sh``
+
+This script has two purposes:
+
+1) Generate a temporary token
+
+2) Write into the GitHub PR thread the current build result
+
+It is used in the post actions.
+
+Usage: ``./HGCTPGValidation/scripts/write_toGitHub.sh "$url" "$MESSAGE"``
+
 
 #### - Main scripts used in the pipeline
 

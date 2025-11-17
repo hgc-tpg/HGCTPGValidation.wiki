@@ -60,6 +60,13 @@ Usage: ``./HGCTPGValidation/scripts/write_toGitHub.sh "$url" "$MESSAGE"``
 
 ``displayHistos.py`` => displays results on a web page
 
+``geom_check.sh`` => Checks the geometry by running the CMSSW script L1Trigger/L1THGCal/test/testHGCalL1TGeometryV16_cfg.py
+
+It is launched in the stahe ``Geom check``.
+
+Usage: ``./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}``
+
+
 #### - Standalone validation
 
 ``standalone_hgctpg_validation.sh`` => runs the standalone validation

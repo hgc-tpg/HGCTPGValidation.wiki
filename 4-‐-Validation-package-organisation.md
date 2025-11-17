@@ -84,9 +84,6 @@ Used in the stage ``Quality checks stage``.
 
 Usage: ``./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}``
 
-./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}
-
-
 #### - Standalone validation
 
 ``standalone_hgctpg_validation.sh`` => runs the standalone validation

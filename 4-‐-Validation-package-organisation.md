@@ -84,15 +84,15 @@ Used in the stage ``Quality checks stage``.
 
 Usage: ``./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}``
 
-#### - Standalone validation
-
-``standalone_hgctpg_validation.sh`` => runs the standalone validation
-
 #### - Help scripts
 
 ``configFunctions.py`` => this module contains all the functions allowing to process multiconfiguration validation
 
 ``get_rss_memory.sh`` => This script is called in ``HGCTPGValidation/scripts/produceData_multiconfiguration.py`` immediately after running ``cmsDriver.py``. It checks periodically the rss memory of the cmsRun process, if the memory becomes greater than a given limit value, the cmsRun process is killed.
+
+#### - Standalone validation
+
+``standalone_hgctpg_validation.sh`` => runs the standalone validation
 
 ### Jenkinsfile
 

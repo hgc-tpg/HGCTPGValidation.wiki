@@ -34,7 +34,7 @@ This directory has one subdirectory /display.
 
 #### - Main scripts used in the pipeline
 
-``installCMSSW.sh`` => installs CMSSW workdir
+``installCMSSW_global.sh`` => installs CMSSW workdir
 
 ``produceData_multiconfiguration.py`` => runs the validation
 

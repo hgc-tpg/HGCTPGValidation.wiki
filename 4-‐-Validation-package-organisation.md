@@ -68,6 +68,8 @@ Usage: ``./HGCTPGValidation/scripts/write_toGitHub.sh "$url" "$MESSAGE"``
 
 ``configFunctions.py`` => this module contains all the functions allowing to process multiconfiguration validation
 
+``get_rss_memory.sh`` => This script is called in ``HGCTPGValidation/scripts/produceData_multiconfiguration.py`` immediately after running ``cmsDriver.py``. It checks periodically the rss memory of the cmsRun process, if the memory becomes greater than a given limit value, the cmsRun process is killed.
+
 ### Jenkinsfile
 
 The package [/HGCTPGValidation](https://github.com/hgc-tpg/HGCTPGValidation/tree/master) contains also the [Jenkinsfile](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/Jenkinsfile) used by Jenkins for the continuous integration. It is described in [the following twiki page](https://github.com/hgc-tpg/HGCTPGValidation/wiki/3-%E2%80%90-Pipeline-description).

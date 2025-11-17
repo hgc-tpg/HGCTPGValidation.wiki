@@ -31,6 +31,14 @@ This directory has one subdirectory /display.
 
 ``get_remoteParam.py`` => in the validation of validation gets the base remote name from the configuration file [/HGCTPGValidation/config/job_val_params.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/job_val_params.yaml)
 
+#### - Preliminary steps
+
+``clean_environment.sh`` => Removes the main working directory of the validation ``test_dir`` and the directory containing the images with histograms. 
+
+Launched in the stage ``Clean the working environment``.
+
+Usage: ``./HGCTPGValidation/scripts/clean_environment.sh ${DATA_DIR} PR$CHANGE_ID``
+
 #### - Jenkins vs GitHub communication
 
 ``read_GitHubcomment.py`` => This script takes the comment from GitHub and split it into two yaml files. It is used in the stage ``Update the configuration``

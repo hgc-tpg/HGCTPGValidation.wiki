@@ -50,6 +50,7 @@ The user has the possibility to run the job with a customised configuration thro
 ```yaml
 "Write your configuration here
 ```
+
 ```
 
 The yaml block is preceded by a sentence containing the words "Jenkins" and "test". 
@@ -83,6 +84,7 @@ configuration:
   - ref: default
     test: s1fw_v2
 ```
+
 ```
 
 It is strongly advised to check your yaml configuration files before writing the PR message. Please use the following online tools:

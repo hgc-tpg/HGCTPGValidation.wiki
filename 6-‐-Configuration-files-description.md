@@ -46,8 +46,10 @@ parameters:
 The Jenkins jobs are run with default sets of configurations given in the yaml file [HGCTPGValidation](https://github.com/hgc-tpg/HGCTPGValidation/tree/master)/[config](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/config)
 /default_multi_subset.yaml.
 The user has the possibility to run the job with a customised configuration through the PR thread. The configuration has to be written in a clearly identified yaml block as:
+```
 ```yaml
 "Write your configuration here
+```
 ```
 
 The yaml block is preceded by a sentence containing the words "Jenkins" and "test". 
@@ -55,6 +57,7 @@ The new configuration could include one or several configuration yaml file, and 
 
 Example of a complete RP message:
 
+```
 Jenkins please test!
 ```yaml
 ---
@@ -79,6 +82,7 @@ description: Default set of comparisons
 configuration:
   - ref: default
     test: s1fw_v2
+```
 ```
 
 It is strongly advised to check your yaml configuration files before writing the PR message. Please use the following online tools:

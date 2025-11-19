@@ -1,6 +1,13 @@
 We will present the scripts from functionalities point of view. All the scripts are in the directory https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts
 
-### Extract the release name from the target branch name 
+### Getting the releases information
+
+#### Getting the branches name:
+
+``get_cmsswRefBranch.py``
+``get_remoteParam.py``
+
+#### Release name: extract the release name from the target branch name 
 The script [extractReleaseName.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/extractReleaseName.sh) is called in the stage ``Set CMSSW environment variables`` of the pipeline. It takes the target branch ``$CHANGE_TARGET`` as argument and returns the CMSSW release version ``$REF_RELEASE``:
 
 ``/HGCTPGValidation/scripts/extractReleaseName.sh $CHANGE_TARGET``
@@ -36,6 +43,10 @@ Every line has the form
 4. Loop over all the lines in the file
 
 For more information, please check the introductory part of the [script](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/getScramArch.sh).
+
+### Initializing the environment, setting CMSSW parameters
+``clean_environment.sh``
+``set_CMSSW_env_variables.groovy``
 
 ### Install the CMSSW environment
 
@@ -80,6 +91,18 @@ The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.tx
 
 --prtitle "$CHANGE_TITLE (from $CHANGE_AUTHOR, $CHANGE_URL)"
 ```
+
+### Checks
+``geom_check.sh``
+``quality_checks.sh``
+
+### Jenkins-GitHub communication
+``read_GitHubcomment.py``
+``write_toGitHub.sh``
+
+### Helpers
+``configFunctions.py``
+``get_rss_memory.sh``
 
 ### Standalone validation
 The validation can be run in standalone mode. The relevent script is:

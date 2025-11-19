@@ -54,7 +54,7 @@ The yaml block is preceded by a sentence containing the words "Jenkins" and "tes
 The new configuration could include one or several configuration yaml file, and one subsets file. If a new subsets file is ommited, one has to use the already existing configurations shortNames. In this case the existing yaml configurations will be replaced with the new ones from the PR message.
 
 Example of a complete RP message:
-----
+
 Jenkins please test!
 ```yaml
 ---

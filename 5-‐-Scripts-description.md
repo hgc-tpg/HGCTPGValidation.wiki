@@ -5,6 +5,7 @@ We will present the scripts from functionalities point of view. All the scripts 
 #### Getting the branches name:
 
 ``get_cmsswRefBranch.py``
+
 ``get_remoteParam.py``
 
 #### Release name: extract the release name from the target branch name 
@@ -45,7 +46,9 @@ Every line has the form
 For more information, please check the introductory part of the [script](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/getScramArch.sh).
 
 ### Initializing the environment, setting CMSSW parameters
+
 ``clean_environment.sh``
+
 ``set_CMSSW_env_variables.groovy``
 
 ### Install the CMSSW environment
@@ -93,15 +96,21 @@ The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.tx
 ```
 
 ### Checks
+
 ``geom_check.sh``
+
 ``quality_checks.sh``
 
 ### Jenkins-GitHub communication
+
 ``read_GitHubcomment.py``
+
 ``write_toGitHub.sh``
 
 ### Helpers
+
 ``configFunctions.py``
+
 ``get_rss_memory.sh``
 
 ### Standalone validation

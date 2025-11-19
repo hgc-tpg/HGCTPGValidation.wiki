@@ -40,3 +40,51 @@ parameters:
     customise: empty
     customise_commands: ''
 ```
+
+## Writing a new configuration as a GitHub PR message
+
+The Jenkins jobs are run with default sets of configurations given in the yaml file [HGCTPGValidation](https://github.com/hgc-tpg/HGCTPGValidation/tree/master)/[config](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/config)
+/default_multi_subset.yaml.
+The user has the possibility to run the job with a customised configuration through the PR thread. The configuration has to be written in a clearly identified yaml block as:
+```yaml
+"Write your configuration here
+```
+
+The yaml block is preceded by a sentence containing the words "Jenkins" and "test". 
+The new configuration could include one or several configuration yaml file, and one subsets file. If a new subsets file is ommited, one has to use the already existing configurations shortNames. In this case the existing yaml configurations will be replaced with the new ones from the PR message.
+
+Example of a complete RP message:
+----
+Jenkins please test!
+```yaml
+---
+shortName: s1fw_v2
+longName: "Stage 1 firmware emulator"
+description: |
+    New description
+parameters:
+    nbOfEvents: 5
+    conditions: auto:phase2_realistic_T21
+    beamspot: VtxSmearedHLLHC14TeV
+    geometry: Extended2026D88
+    era: Phase2C17I13M9
+    inputCommands: '"keep *"'
+    filein: 
+        file:file.root
+    customise: L1Trigger/L1THGCal/customLayer1.custom_layer1_latestfw
+    customise_commands: "...."
+---
+subsetName: new_default_subset
+description: Default set of comparisons
+configuration:
+  - ref: default
+    test: s1fw_v2
+```
+
+It is strongly advised to check your yaml configuration files before writing the PR message. Please use the following online tools:
+
+https://www.yamllint.com/
+
+https://onlineyamltools.com/validate-yaml
+
+https://yamlchecker.com/

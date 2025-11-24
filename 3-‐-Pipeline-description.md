@@ -158,7 +158,7 @@ During the validation process we extract some additional information: CMSSW modu
 
 ## Geom Check
 
-In this stage the script we run the CMSSW script testHGCalL1TGeometryV16_cfg.py via the bash script geom_check.sh:
+In this stage we run the CMSSW script [testHGCalL1TGeometryV16_cfg.py](https://github.com/hgc-tpg/cmssw/blob/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal/test/testHGCalL1TGeometryV16_cfg.py) via the bash script [geom_check.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/geom_check.sh):
 
 ``./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}``
 

@@ -26,7 +26,7 @@ The pipeline is organised into 5 main stages, each of them divided in sub-stages
 
   - Produce Test
 
-- Display
+  - Display
 
 - Geom Check
 

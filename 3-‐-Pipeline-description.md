@@ -142,7 +142,7 @@ This stage is performed only if the two previous stages, Produce Ref and Prod
 
 The data generated are used to create histograms and to display them on a webpage. All the histograms are defined in the file [HGCALTriggerPrimitivesHistos.txt](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/data/HGCALTriggerPrimitivesHistos.txt).
 
-This is done by the script ``/HGCTPGValidation/scripts/displayHistos.py``. It takes the following arguments:
+This is done by the script [displayHistos.py](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/displayHistos.py). It takes the following arguments:
 
 ``--subsetconfig ${CONFIG_SUBSET}`` is the name of the configuration set
 

@@ -168,4 +168,6 @@ A root file test_triggergeom.root is created. It is possible to access it via th
 
 At the end of the pipeline, a post section allows to perform several actions depending on the job status. 
 
+No matter the outcome of the job, a message with the job status is printed to the PR thread. 
+
 In the case of success or failure, an email is sent to the administrator of the HGCal TPG validation giving a information about the Pull Request and the URL of the validation web page.

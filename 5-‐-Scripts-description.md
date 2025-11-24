@@ -49,7 +49,15 @@ For more information, please check the introductory part of the [script](https:/
 
 ``clean_environment.sh``
 
+This script is launched in the stage ``Clean the working environment``.
+
+Usage: ``./HGCTPGValidation/scripts/clean_environment.sh ${DATA_DIR} PR$CHANGE_ID``
+
+
 ``set_CMSSW_env_variables.groovy``
+
+Run in the stage ``Set CMSSW environment variables``.
+
 
 ### Install the CMSSW environment
 
@@ -99,19 +107,52 @@ The list of the histograms is given in the file [HGCALTriggerPrimitivesHistos.tx
 
 ``geom_check.sh``
 
+Checks the geometry by running the CMSSW script L1Trigger/L1THGCal/test/testHGCalL1TGeometryV16_cfg.py
+
+It is launched in the stahe ``Geom check``.
+
+Usage: ``./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}``
+
 ``quality_checks.sh``
+
+The quality checks are part of [the workflow for pull requests to CMSSW](https://cms-sw.github.io/PRWorkflow.html). We integrated them as a part of our validation process. 
+
+Used in the stage ``Quality checks stage``.
+
+Usage: ``./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}``
+
 
 ### Jenkins-GitHub communication
 
 ``read_GitHubcomment.py``
 
+It is used in the stage ``Update the configuration``
+[[HGCTPGValidation/scripts/read_GitHubcomment.py](https://github.com/hgc-tpg/HGCTPGValidation/tree/master)/[scripts](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts)
+/read_GitHubcomment.py)
+
+Usage: ``python ../HGCTPGValidation/scripts/read_GitHubcomment.py --fileGitHub comment.tmp --fileSubset default_multi_subset.yaml``
+
 ``write_toGitHub.sh``
+
+This script has two purposes:
+
+1) Generate a temporary token
+
+2) Write into the GitHub PR thread the current build result
+
+It is used in the post actions.
+
+Usage: ``./HGCTPGValidation/scripts/write_toGitHub.sh "$url" "$MESSAGE"``
 
 ### Helpers
 
 ``configFunctions.py``
 
+This script contains specialized functions for reading and checking the schemas of the YAML configuration files. The functions define the parameters, giving their type and, for some of them, the default values. 
+
 ``get_rss_memory.sh``
+
+This script is called in ``HGCTPGValidation/scripts/produceData_multiconfiguration.py`` immediately after running ``cmsDriver.py``. It checks periodically the rss memory of the cmsRun process, if the memory becomes greater than a given limit value, the cmsRun process is killed.
 
 ### Standalone validation
 The validation can be run in standalone mode. The relevent script is:

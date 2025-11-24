@@ -73,7 +73,9 @@ The next sequence is very important for the validation process as we install the
 
 ### Clean the working environment
 
-The purpose of the “clean environment” stage is to remove the directory containing the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build. 
+The purpose of the “clean environment” stage is to remove:
+- the directory containing the scripts and data files generated during the CMSSW test and ref simulations 
+- the directory with the histograms for the PR (``/data/jenkins/workspace/validation_data/PR$CHANGE_ID``) in the case it was created during a previous build
 
 ### Set CMSSW environment variables
 

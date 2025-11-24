@@ -93,7 +93,7 @@ For the both types of jobs we have a set of variables, different scripts are use
 
 ### Update the configuration
 
-This stage is performed only if the job was triggered by a PR comment that contains the keywords “Jenkins” and “test”. The PR comment is analysed by the script ``read_GitHubcomment.py``, the configurations and the new subset are written in separate yaml files. 
+This stage is performed only if the job was triggered by a PR comment that contains the keywords “Jenkins” and “test”. The PR comment is analysed by the script [read_GitHubcomment.py](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/read_GitHubcomment.py), the configurations and the new subset are written in separate yaml files. 
 
 ``python ../HGCTPGValidation/scripts/read_GitHubcomment.py --fileGitHub comment.tmp --fileSubset default_multi_subset.yaml``
 

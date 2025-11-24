@@ -132,7 +132,7 @@ The Produce stage is run for the “test branch" over all the configuration se
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_TEST}``
 
-## Display
+### Display
 
 This stage is performed only if the two previous stages, Produce Ref and Produce Test, finished successfully.
 

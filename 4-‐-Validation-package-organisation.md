@@ -35,34 +35,15 @@ This directory has one subdirectory /display.
 
 ``clean_environment.sh`` => Removes the main working directory of the validation ``test_dir`` and the directory containing the images with histograms. 
 
-Launched in the stage ``Clean the working environment``.
-
-Usage: ``./HGCTPGValidation/scripts/clean_environment.sh ${DATA_DIR} PR$CHANGE_ID``
-
 ``set_CMSSW_env_variables.groovy`` => Sets the CMSSW environment variables depending of the type of validation, validation of the CMSSW code or validation of the validation code.
-
-Run in the stage ``Set CMSSW environment variables``.
 
 #### - Jenkins vs GitHub communication
 
-``read_GitHubcomment.py`` => This script takes the comment from GitHub and split it into two yaml files. It is used in the stage ``Update the configuration``
-[[HGCTPGValidation/scripts/read_GitHubcomment.py](https://github.com/hgc-tpg/HGCTPGValidation/tree/master)/[scripts](https://github.com/hgc-tpg/HGCTPGValidation/tree/master/scripts)
-/read_GitHubcomment.py)
+``read_GitHubcomment.py`` => This script takes the comment from GitHub and split it into two yaml files. 
 
-Usage: ``python ../HGCTPGValidation/scripts/read_GitHubcomment.py --fileGitHub comment.tmp --fileSubset default_multi_subset.yaml``
-
-``write_toGitHub.sh``
+``write_toGitHub.sh`` => the script generates a temporary token and writes the current build result into the GitHub PR thread.
 
 This script has two purposes:
-
-1) Generate a temporary token
-
-2) Write into the GitHub PR thread the current build result
-
-It is used in the post actions.
-
-Usage: ``./HGCTPGValidation/scripts/write_toGitHub.sh "$url" "$MESSAGE"``
-
 
 #### - Main scripts used in the pipeline
 
@@ -72,23 +53,15 @@ Usage: ``./HGCTPGValidation/scripts/write_toGitHub.sh "$url" "$MESSAGE"``
 
 ``displayHistos.py`` => displays results on a web page
 
-``geom_check.sh`` => Checks the geometry by running the CMSSW script L1Trigger/L1THGCal/test/testHGCalL1TGeometryV16_cfg.py
+``geom_check.sh`` => Checks the new geometry by running a CMSSW script. 
 
-It is launched in the stahe ``Geom check``.
-
-Usage: ``./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}``
-
-``quality_checks.sh`` =>  The quality checks are part of [the workflow for pull requests to CMSSW](https://cms-sw.github.io/PRWorkflow.html). We integrated them as a part of our validation process. 
-
-Used in the stage ``Quality checks stage``.
-
-Usage: ``./HGCTPGValidation/scripts/quality_checks.sh ${REF_RELEASE} ${LABEL_TEST}``
+``quality_checks.sh`` =>  The script performs the CMSSW code quality checks.
 
 #### - Help scripts
 
 ``configFunctions.py`` => this module contains all the functions allowing to process multiconfiguration validation
 
-``get_rss_memory.sh`` => This script is called in ``HGCTPGValidation/scripts/produceData_multiconfiguration.py`` immediately after running ``cmsDriver.py``. It checks periodically the rss memory of the cmsRun process, if the memory becomes greater than a given limit value, the cmsRun process is killed.
+``get_rss_memory.sh`` => This script checks periodically the rss memory of the cmsRun process.
 
 #### - Standalone validation
 

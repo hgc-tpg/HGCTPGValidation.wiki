@@ -162,7 +162,7 @@ In this stage we run the CMSSW script [testHGCalL1TGeometryV16_cfg.py](https://g
 
 ``./HGCTPGValidation/scripts/geom_check.sh ${TEST_RELEASE} ${LABEL_TEST}``
 
-A root file test_triggergeom.root is created. 
+A root file test_triggergeom.root is created. It is possible to access it via the Jenkins Console Output. 
 
 ## Post actions
 

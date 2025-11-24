@@ -140,7 +140,7 @@ The Produce stage is run for the “test branch" over all the configuration se
 
 This stage is performed only if the two previous stages, Produce Ref and Produce Test, finished successfully.
 
-The data generated are used to create histograms and to display them on a webpage. All the histograms are defined in the file ``HGCTPGValidation/data/HGCALTriggerPrimitivesHistos.txt``.
+The data generated are used to create histograms and to display them on a webpage. All the histograms are defined in the file [HGCALTriggerPrimitivesHistos.txt](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/data/HGCALTriggerPrimitivesHistos.txt).
 
 This is done by the script ``/HGCTPGValidation/scripts/displayHistos.py``. It takes the following arguments:
 

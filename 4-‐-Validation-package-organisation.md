@@ -43,7 +43,6 @@ This directory has one subdirectory /display.
 
 ``write_toGitHub.sh`` => the script generates a temporary token and writes the current build result into the GitHub PR thread.
 
-This script has two purposes:
 
 #### - Main scripts used in the pipeline
 

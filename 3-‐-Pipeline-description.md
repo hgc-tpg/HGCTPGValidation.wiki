@@ -120,7 +120,7 @@ In the stage we install CMSSW work directory, compile the code and produce data 
 
 ###  Install Ref Release
 
-The purpose of this stage is to install CMSSW work directory and compile the code for the reference (ref) release. This is done by the script [installCMSSW.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) using the appropriate parameters.
+The purpose of this stage is to install CMSSW work directory and compile the code for the reference (ref) release. This is done by the script [installCMSSW_global.sh](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW_global.sh) using the appropriate parameters.
 
 ``python ../../../HGCTPGValidation/scripts/produceData_multiconfiguration.py --subsetconfig ${CONFIG_SUBSET} --label ${LABEL_REF}``
 

@@ -98,9 +98,9 @@ This stage is performed only if the job was triggered by a PR comment that conta
 ``python ../HGCTPGValidation/scripts/read_GitHubcomment.py --fileGitHub comment.tmp --fileSubset default_multi_subset.yaml``
 
 ## Install CMSSW Test release
-The purpose of this stage is to install CMSSW work directory and compile the code for the Test release. This is done by the script [``installCMSSW.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW.sh) using the appropriate parameters.
+The purpose of this stage is to install CMSSW work directory and compile the code for the Test release. This is done by the script [``installCMSSW_global.sh``](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/scripts/installCMSSW_global.sh) using the appropriate parameters.
 
-``/HGCTPGValidation/scripts/installCMSSW.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $BASE_REMOTE $CHANGE_BRANCH $CHANGE_TARGET ${LABEL_TEST}``
+``/HGCTPGValidation/scripts/installCMSSW_global.sh $SCRAM_ARCH $REF_RELEASE $REMOTE $BASE_REMOTE $CHANGE_BRANCH $CHANGE_TARGET ${LABEL_TEST}``
 
 
 ## Quality Checks

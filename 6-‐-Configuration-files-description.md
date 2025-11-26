@@ -44,7 +44,7 @@ parameters:
 ## Writing a new configuration as a GitHub PR message
 
 The Jenkins jobs are run with default sets of configurations given in the yaml file [default_multi_subset.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default_multi_subset.yaml).
-The user has the possibility to run the job with a customised configuration through the PR thread. The configuration has to be written in a clearly identified yaml block as:
+The user has the possibility to run the job with a customised configuration through the PR thread. The configuration has to be written in a clearly identified unique yaml block as:
 ````
 ```yaml
 Write your configuration here
@@ -53,7 +53,7 @@ Write your configuration here
 ````
 
 The yaml block is preceded by a sentence containing the words "Jenkins" and "test". 
-The new configuration could include one or several configuration yaml file, and one subsets file. If a new subsets file is ommited, one has to use the already existing configurations shortNames. In this case the existing yaml configurations will be replaced with the new ones from the PR message.
+The new configuration could include one or several configuration yaml file, and one subsets file. The configuration files have to be separated by "---". If a new subsets file is ommited, one has to use the already existing configurations shortNames. In this case the existing yaml configurations will be replaced with the new ones from the PR message.
 
 Example of a complete RP message:
 

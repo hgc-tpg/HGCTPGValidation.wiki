@@ -49,7 +49,6 @@ The user has the possibility to run the job with a customised configuration thro
 ```yaml
 Write your configuration here
 ```
-
 ````
 
 The yaml block is preceded by a sentence containing the words "Jenkins" and "test". 

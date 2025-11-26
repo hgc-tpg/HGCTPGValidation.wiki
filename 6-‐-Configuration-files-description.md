@@ -43,7 +43,7 @@ parameters:
 
 ## Writing a new configuration as a GitHub PR message
 
-The Jenkins jobs are run with default sets of configurations given in the yaml file [default_multi_subset.yam](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default_multi_subset.yaml).
+The Jenkins jobs are run with default sets of configurations given in the yaml file [default_multi_subset.yaml](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default_multi_subset.yaml).
 The user has the possibility to run the job with a customised configuration through the PR thread. The configuration has to be written in a clearly identified yaml block as:
 ````
 ```yaml

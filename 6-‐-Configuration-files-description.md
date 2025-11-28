@@ -50,6 +50,7 @@ The user has the possibility to run the job with a customised configuration thro
 Write your configuration here
 ```
 ````
+Please note that if you forget to include the above identifiers, the job will run without error, but your configuration will not be used.    
 
 The yaml block is preceded by a sentence containing the words "Jenkins" and "test". 
 The new configuration could include one or several configuration yaml file, and one subsets file. The configuration files have to be separated by "---". If a new subsets file is ommited, one has to use the already existing configurations shortNames. In this case the existing yaml configurations will be replaced with the new ones from the PR message.

@@ -8,10 +8,12 @@ Each subset configuration file contains a **subset name**, **detailed descriptio
 
 In the subset configuration file presented below, we have two pairs of configurations, the first one uses the ``default`` configuration for the reference and test branches, the second one, validation will compare validation results generated with ``bcstc`` configuration.
 
+Please note, the **subset name** should not contain spaces.
+
 ---
 
 ```
-subsetName: default subset
+subsetName: defaultSubset
 description: Default set of comparisons
 configuration:
     - ref: default
@@ -20,7 +22,10 @@ configuration:
       test: bcstc
 ```
 
-Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed as input to CMSSW tool cmsDriver in the [HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for some display purposes. In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml): 
+Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed as input to CMSSW tool cmsDriver in the [HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for some display purposes. 
+Please note, the ``shortName`` should not contain spaces.
+
+In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml):
 
 ```
 ---

@@ -22,8 +22,10 @@ configuration:
       test: bcstc
 ```
 
-Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed as input to CMSSW tool cmsDriver in the [HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for some display purposes. 
+Each particular configuration includes four types of information: ``shortName``, ``longName``, ``description`` and ``parameters``. The ``parameters`` are needed as input to CMSSW tool cmsDriver in the [HGCAL TPG simulation](https://github.com/hgc-tpg/cmssw/tree/hgc-tpg-devel-CMSSW_14_0_0_pre1/L1Trigger/L1THGCal) while the ``shortName`` and ``longName`` are used for handling the configuration and for some display purposes. 
 Please note, the ``shortName`` should not contain spaces.
+
+All the parameters are mandatory, except three of them: procModifiers, customise and customise_commands.
 
 In the following example, we present the yaml file for the [default configuration](https://github.com/hgc-tpg/HGCTPGValidation/blob/master/config/default.yaml):
 
